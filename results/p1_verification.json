@@ -1,0 +1,214 @@
+{
+  "milestone": "P1",
+  "generated_at_utc": "2026-11-26T21:17:02.382051+00:00",
+  "scope": "infrastructure_only",
+  "unresolved_issues": [],
+  "python": {
+    "version": "3.11.9",
+    "project_venv": true,
+    "package_layout": "src/editable",
+    "imports": {
+      "maintidoc": "passed",
+      "psycopg": "passed",
+      "dotenv": "passed",
+      "pytest": "passed"
+    },
+    "packages": {
+      "Pygments": "2.21.0",
+      "colorama": "0.4.6",
+      "iniconfig": "2.3.1",
+      "maintidoc": "0.1.0",
+      "packaging": "26.4",
+      "pip": "24.0",
+      "pluggy": "1.7.0",
+      "psycopg": "3.3.9",
+      "psycopg-binary": "3.3.9",
+      "pytest": "9.2.0",
+      "python-dotenv": "1.2.4",
+      "setuptools": "65.5.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "pip_check": {
+      "return_code": 0,
+      "status": "passed"
+    }
+  },
+  "docker": {
+    "engine_version": "29.2.1",
+    "container_mode": "linux",
+    "compose_version": "5.0.2",
+    "container": "maintidoc-db",
+    "health": "healthy",
+    "image_tag": "pgvector/pgvector:pg16",
+    "image_id": "sha256:484e838076e04939d27d3e176e91c86eea96236126023be8d3059761122e579f",
+    "image_repo_digests": [
+      "pgvector/pgvector@sha256:484e838076e04939d27d3e176e91c86eea96236126023be8d3059761122e579f"
+    ],
+    "ports": {
+      "5432/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "5433"
+        }
+      ]
+    },
+    "persistent_volumes": [
+      "maintidoc_pgdata"
+    ]
+  },
+  "database_initialization": {
+    "return_codes": [
+      0,
+      0
+    ],
+    "idempotence": "passed"
+  },
+  "database": {
+    "connection": "passed",
+    "postgresql_version": "16.16 (Debian 16.16-1.pgdg12+1)",
+    "postgresql_banner": "PostgreSQL 16.16 (Debian 16.16-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+    "database": "maintidoc",
+    "user": "maintidoc",
+    "pgvector_version": "0.8.7",
+    "similarity": {
+      "fixture_type": "synthetic_infrastructure_vectors",
+      "dimensions": 3,
+      "query": [
+        1,
+        0,
+        0
+      ],
+      "inserted_vectors": 3,
+      "expected_nearest_id": 1,
+      "actual_nearest_id": 1,
+      "matches": [
+        {
+          "id": 1,
+          "cosine_similarity": 1.0
+        },
+        {
+          "id": 2,
+          "cosine_similarity": 0.0
+        },
+        {
+          "id": 3,
+          "cosine_similarity": -1.0
+        }
+      ],
+      "passed": true
+    },
+    "temporary_table_removed": true
+  },
+  "unit_tests": {
+    "return_code": 0,
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 0.24,
+    "cases": [
+      {
+        "name": "test_defaults_and_secret_redaction",
+        "passed": true
+      },
+      {
+        "name": "test_env_file_and_process_precedence_without_mutation",
+        "passed": true
+      },
+      {
+        "name": "test_missing_or_placeholder_password[]",
+        "passed": true
+      },
+      {
+        "name": "test_missing_or_placeholder_password[change_me]",
+        "passed": true
+      },
+      {
+        "name": "test_missing_or_placeholder_password[password]",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_or_unsafe_port[abc]",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_or_unsafe_port[0]",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_or_unsafe_port[5432]",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_or_unsafe_port[65536]",
+        "passed": true
+      },
+      {
+        "name": "test_rejects_other_database_targets[HOST-example.org]",
+        "passed": true
+      },
+      {
+        "name": "test_rejects_other_database_targets[NAME-postgres]",
+        "passed": true
+      },
+      {
+        "name": "test_rejects_other_database_targets[USER-postgres]",
+        "passed": true
+      },
+      {
+        "name": "test_no_dotenv_variable_expansion",
+        "passed": true
+      }
+    ]
+  },
+  "integration_tests": {
+    "return_code": 0,
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 0.28,
+    "cases": [
+      {
+        "name": "test_database_connection_and_identity",
+        "passed": true
+      },
+      {
+        "name": "test_pgvector_similarity_and_temporary_cleanup",
+        "passed": true
+      }
+    ]
+  },
+  "git_hygiene": {
+    "branch": "main",
+    "remote_count": 0,
+    "ignored": {
+      ".env": true,
+      ".venv/": true,
+      "__pycache__/probe.pyc": true,
+      "data/raw/probe.pdf": true,
+      "results/probe.png": true,
+      "models/probe.safetensors": true,
+      "pgdata/probe": true
+    },
+    "env_example_versioned": true,
+    "verification_report_versioned": true,
+    "tracked_secrets": false,
+    "credential_content_scan": "passed"
+  },
+  "resources": {
+    "measurement": "single_idle_snapshot_after_tests",
+    "container_cpu_percent": "5.19%",
+    "container_memory": "33.59MiB / 7.643GiB",
+    "container_memory_percent": "0.43%",
+    "container_pids": 6,
+    "project_drive_free_bytes": 114964787200,
+    "host_total_physical_bytes": 16943685632,
+    "host_available_physical_bytes": 5483692032
+  },
+  "execution_seconds": 5.641,
+  "status": "passed"
+}

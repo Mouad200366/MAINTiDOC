@@ -1,0 +1,2103 @@
+{
+  "schema_version": 1,
+  "milestone": "P6",
+  "recorded_at_utc": "2026-11-27T01:43:44.440837+00:00",
+  "implementation_status": "complete_with_documented_backend_limitations",
+  "scope": {
+    "Streamlit_interface": true,
+    "existing_P2_P5_reused": true,
+    "new_models": false,
+    "equipment_control": false,
+    "external_APIs": false,
+    "P7_started": false
+  },
+  "environment": {
+    "python": "3.11.9",
+    "streamlit": "1.67.0",
+    "added_dependencies": {
+      "altair": "6.3.0",
+      "itsdangerous": "2.2.0",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "pandas": "3.1.1",
+      "protobuf": "7.36.2",
+      "pyarrow": "26.0.1",
+      "pydeck": "0.9.3",
+      "python-dateutil": "4.0.0",
+      "python-multipart": "0.0.34",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1",
+      "starlette": "1.10.0",
+      "streamlit": "1.67.0",
+      "uvicorn": "0.54.0",
+      "watchdog": "7.1.1"
+    },
+    "existing_dependency_changes": {},
+    "pip_check": {
+      "exit_code": 0,
+      "result": "No broken requirements found."
+    },
+    "models": {
+      "schema_version": 1,
+      "sentence_transformers_version": "6.3.0",
+      "library_versions": {
+        "torch": "2.9.1+cu128",
+        "torchvision": "0.24.1+cu128",
+        "sentence-transformers": "6.3.0",
+        "transformers": "5.24.1"
+      },
+      "ollama_version": "0.32.1",
+      "bge": {
+        "identifier": "bge-m3:latest",
+        "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+        "size_bytes": 1157672605,
+        "quantization": "F16",
+        "parameter_size": "566.70M",
+        "license": "MIT",
+        "model_info": {
+          "bert.attention.causal": false,
+          "bert.attention.head_count": 16,
+          "bert.attention.layer_norm_epsilon": 1e-05,
+          "bert.block_count": 24,
+          "bert.context_length": 8192,
+          "bert.embedding_length": 1024,
+          "bert.feed_forward_length": 4096,
+          "bert.pooling_type": 2,
+          "general.architecture": "bert",
+          "general.file_type": 1,
+          "general.license": "mit",
+          "general.parameter_count": 566703104,
+          "general.quantization_version": 2,
+          "general.size_label": "567M",
+          "general.tags": null,
+          "general.type": "model",
+          "tokenizer.ggml.add_bos_token": true,
+          "tokenizer.ggml.add_eos_token": true,
+          "tokenizer.ggml.add_space_prefix": true,
+          "tokenizer.ggml.bos_token_id": 0,
+          "tokenizer.ggml.cls_token_id": 0,
+          "tokenizer.ggml.eos_token_id": 2,
+          "tokenizer.ggml.mask_token_id": 250001,
+          "tokenizer.ggml.model": "t5",
+          "tokenizer.ggml.padding_token_id": 1,
+          "tokenizer.ggml.pre": "default",
+          "tokenizer.ggml.precompiled_charsmap": null,
+          "tokenizer.ggml.remove_extra_whitespaces": true,
+          "tokenizer.ggml.scores": null,
+          "tokenizer.ggml.seperator_token_id": 2,
+          "tokenizer.ggml.token_type": null,
+          "tokenizer.ggml.token_type_count": 1,
+          "tokenizer.ggml.tokens": null,
+          "tokenizer.ggml.unknown_token_id": 3
+        },
+        "capabilities": [
+          "embedding"
+        ]
+      },
+      "qwen": {
+        "identifier": "qwen3-vl:4b-instruct-q4_K_M",
+        "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "size_bytes": 3337225651,
+        "quantization": "Q4_K_M",
+        "parameter_size": "4.0B",
+        "license": "Apache-2.0",
+        "model_info": {
+          "general.architecture": "qwen3vl",
+          "general.file_type": 15,
+          "general.parameter_count": 4022468096,
+          "general.quantization_version": 2,
+          "qwen3vl.attention.head_count": 32,
+          "qwen3vl.attention.head_count_kv": 8,
+          "qwen3vl.attention.key_length": 128,
+          "qwen3vl.attention.layer_norm_rms_epsilon": 1e-06,
+          "qwen3vl.attention.value_length": 128,
+          "qwen3vl.block_count": 36,
+          "qwen3vl.context_length": 262144,
+          "qwen3vl.embedding_length": 2560,
+          "qwen3vl.feed_forward_length": 9728,
+          "qwen3vl.n_deepstack_layers": 3,
+          "qwen3vl.rope.dimension_sections": null,
+          "qwen3vl.rope.freq_base": 5000000,
+          "tokenizer.ggml.add_eos_token": false,
+          "tokenizer.ggml.add_padding_token": false,
+          "tokenizer.ggml.eos_token_id": 151645,
+          "tokenizer.ggml.eos_token_ids": null,
+          "tokenizer.ggml.merges": null,
+          "tokenizer.ggml.model": "gpt2",
+          "tokenizer.ggml.padding_token_id": 151643,
+          "tokenizer.ggml.pre": "qwen2",
+          "tokenizer.ggml.scores": null,
+          "tokenizer.ggml.token_type": null,
+          "tokenizer.ggml.tokens": null
+        },
+        "capabilities": [
+          "completion",
+          "vision",
+          "tools"
+        ]
+      },
+      "clip_image": {
+        "identifier": "sentence-transformers/clip-ViT-B-32",
+        "revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+        "local_path": "models/huggingface/clip-image/327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+        "selected_download_bytes": 606651129,
+        "license": "not_declared_in_mirror",
+        "license_upstream": "MIT (OpenAI CLIP)",
+        "license_upstream_source": "https://github.com/openai/CLIP/blob/main/LICENSE",
+        "download_seconds": 76.937,
+        "quantization": "unquantized checkpoint",
+        "weights": [
+          {
+            "path": "0_CLIPModel/model.safetensors",
+            "bytes": 605157884,
+            "sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d",
+            "tensor_dtypes": [
+              "F32",
+              "I64"
+            ]
+          }
+        ],
+        "files": [
+          {
+            "path": "0_CLIPModel/config.json",
+            "bytes": 4025,
+            "sha256": "f77ab2f54a03090c5dcac397670c254c39cd7a311611cafb5a79de3b07cd13ff"
+          },
+          {
+            "path": "0_CLIPModel/merges.txt",
+            "bytes": 524619,
+            "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+          },
+          {
+            "path": "0_CLIPModel/model.safetensors",
+            "bytes": 605157884,
+            "sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d"
+          },
+          {
+            "path": "0_CLIPModel/preprocessor_config.json",
+            "bytes": 316,
+            "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+          },
+          {
+            "path": "0_CLIPModel/special_tokens_map.json",
+            "bytes": 389,
+            "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+          },
+          {
+            "path": "0_CLIPModel/tokenizer_config.json",
+            "bytes": 604,
+            "sha256": "3edc310a85caaac28f2bfbd70be572f8b52c1b8661a4f92c25d8810ef29a3224"
+          },
+          {
+            "path": "0_CLIPModel/vocab.json",
+            "bytes": 961143,
+            "sha256": "3f0c4f7d2086b61b38487075278ea9ed04edb53a03cbb045b86c27190fa8fb69"
+          },
+          {
+            "path": "config_sentence_transformers.json",
+            "bytes": 116,
+            "sha256": "7ce74d59a1f531a538d4daf3df7058d4a6ab724768da0929a38deabe90fabd3b"
+          },
+          {
+            "path": "modules.json",
+            "bytes": 122,
+            "sha256": "c05ee467d00d460b77a264597d9af76121e3e87300ae0777f3c8fdb9babaaa79"
+          }
+        ]
+      },
+      "clip_text": {
+        "identifier": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+        "revision": "58edf8cada9e398793dca955574a48cbb7f18be2",
+        "local_path": "models/huggingface/clip-multilingual/58edf8cada9e398793dca955574a48cbb7f18be2",
+        "selected_download_bytes": 543485296,
+        "license": "apache-2.0",
+        "license_upstream": null,
+        "license_upstream_source": null,
+        "download_seconds": 151.094,
+        "quantization": "unquantized checkpoint",
+        "weights": [
+          {
+            "path": "2_Dense/model.safetensors",
+            "bytes": 1572984,
+            "sha256": "d12568dc7300970a4d3dbb49068ad16cd89b99840b74b026f8e48071e9414f74",
+            "tensor_dtypes": [
+              "F32"
+            ]
+          },
+          {
+            "path": "model.safetensors",
+            "bytes": 538947416,
+            "sha256": "7b968c09938603158413ea2c91af82e82158ebb6db901a6cf97c28ce7d7ebc6d",
+            "tensor_dtypes": [
+              "F32"
+            ]
+          }
+        ],
+        "files": [
+          {
+            "path": "1_Pooling/config.json",
+            "bytes": 190,
+            "sha256": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56"
+          },
+          {
+            "path": "2_Dense/config.json",
+            "bytes": 115,
+            "sha256": "48f4dfaf605a6c2869cd200970e54911c6c15053781d2bdcf3e81e89e77662ed"
+          },
+          {
+            "path": "2_Dense/model.safetensors",
+            "bytes": 1572984,
+            "sha256": "d12568dc7300970a4d3dbb49068ad16cd89b99840b74b026f8e48071e9414f74"
+          },
+          {
+            "path": "config.json",
+            "bytes": 572,
+            "sha256": "edc12f518bfc445dedfe8a7c58374ea659525e0b6e67814686bd6cd57f90f8b3"
+          },
+          {
+            "path": "config_sentence_transformers.json",
+            "bytes": 122,
+            "sha256": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8"
+          },
+          {
+            "path": "model.safetensors",
+            "bytes": 538947416,
+            "sha256": "7b968c09938603158413ea2c91af82e82158ebb6db901a6cf97c28ce7d7ebc6d"
+          },
+          {
+            "path": "modules.json",
+            "bytes": 341,
+            "sha256": "f83ea5d68ac85ec15f650b350f0dc37b03d63abd60442f518e14c06f479beee6"
+          },
+          {
+            "path": "sentence_bert_config.json",
+            "bytes": 53,
+            "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f"
+          },
+          {
+            "path": "special_tokens_map.json",
+            "bytes": 112,
+            "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+          },
+          {
+            "path": "tokenizer.json",
+            "bytes": 1961847,
+            "sha256": "5b4e1a8171c81dfd666ae40265b9530c6e0b3d53923fe8ac493dcc84229adf81"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "bytes": 371,
+            "sha256": "8f66d0ad85be46afc77e0bbf48312cff326ddb9e7290926df96a8228d69a814e"
+          },
+          {
+            "path": "vocab.txt",
+            "bytes": 995526,
+            "sha256": "fe0fda7c425b48c516fc8f160d594c8022a0808447475c1a7c6d6479763f310c"
+          }
+        ]
+      }
+    }
+  },
+  "startup": {
+    "command": ".venv/Scripts/python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.headless=true",
+    "url": "http://127.0.0.1:8501",
+    "health_http_status": 200,
+    "health_body": "ok",
+    "local_only_listener_verified": true,
+    "health_and_model_identity": {
+      "postgresql": true,
+      "ollama": true,
+      "models": true
+    },
+    "startup_probe_seconds": 1.426,
+    "server_left_running": true
+  },
+  "implementation": {
+    "entrypoint": "app.py",
+    "package": "src/maintidoc/ui",
+    "default_mode": "Agentique",
+    "modes": [
+      "Agentique",
+      "Classique"
+    ],
+    "upload_limits": {
+      "PDF_bytes": 20971520,
+      "PDF_pages": 40,
+      "image_bytes": 10485760,
+      "image_pixels": 16000000
+    },
+    "server_access_groups": [
+      "academic-demo"
+    ],
+    "production_authentication": false,
+    "history_used_as_model_context": false,
+    "max_history_exchanges": 20,
+    "global_response_cache": false,
+    "expensive_request_serialization": "shared nonblocking process lock, UI indexing and both QA modes",
+    "source_resolution": "authorized backend metadata, context IDs, confined original assets and SHA256",
+    "untrusted_HTML_execution": false,
+    "hidden_reasoning_display": false,
+    "invented_confidence_display": false
+  },
+  "tests": {
+    "unique_passed": 217,
+    "existing_preserved": 170,
+    "P6_unit": 29,
+    "P6_mock_AppTest": 11,
+    "P6_real_integration": 7,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "execution_groups": [
+      {
+        "artifact": "results/p6-regression.xml",
+        "tests": 210,
+        "passed": 210,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "test_seconds_sum": 105.746
+      },
+      {
+        "artifact": "results/p6-actual-ui.xml",
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "test_seconds_sum": 160.954
+      }
+    ],
+    "post_layout_retest": {
+      "artifact": "results/p6-ui-layout.xml",
+      "tests": 11,
+      "passed": 11,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "test_seconds_sum": 4.239
+    },
+    "grouping_note": "Seven P6 integrations deselected in regression group were run separately; no duplicate unique test count.",
+    "development_failures": [
+      {
+        "passed": 34,
+        "failed": 4,
+        "cause": "AppTest uploader positional selectors; fixed by widget key"
+      },
+      {
+        "passed": 37,
+        "failed": 1,
+        "cause": "assertion on escaped Markdown underscore; fixed assertion"
+      }
+    ],
+    "infrastructure_failures": "forced in mock AppTest without stopping real services",
+    "encoded_injection": "targeted unit confirms scanner miss and invariant fixed scope/tool schemas; not exhaustive detection"
+  },
+  "actual_UI_cases": {
+    "existing_pdf_duplicate": {
+      "actual_execution": true,
+      "duplicate_status": "already_indexed",
+      "result": {
+        "status": "already_indexed",
+        "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+        "document": {
+          "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+          "fingerprint": "3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+          "title": "attention is all you need.pdf",
+          "pages": 11,
+          "elements": 29,
+          "text_vectors": 29,
+          "visual_vectors": 5,
+          "expected_text_vectors": 29,
+          "expected_visual_vectors": 5,
+          "partial_elements": 3,
+          "status": "indexed"
+        },
+        "seconds": 0.179,
+        "generated_text_vectors": 0,
+        "generated_visual_vectors": 0,
+        "generated_descriptions": 0
+      },
+      "seconds": 1.547,
+      "no_inference_on_duplicate": true
+    },
+    "new_pdf_indexing": {
+      "actual_execution": true,
+      "result": {
+        "status": "indexed",
+        "document_id": "doc_71342ca250c8d73634d2e963e0cbfb16303126f50a23e3dab29bbccc05a1a139",
+        "document": {
+          "document_id": "doc_71342ca250c8d73634d2e963e0cbfb16303126f50a23e3dab29bbccc05a1a139",
+          "fingerprint": "71342ca250c8d73634d2e963e0cbfb16303126f50a23e3dab29bbccc05a1a139",
+          "title": "p6-verification.pdf",
+          "pages": 1,
+          "elements": 1,
+          "text_vectors": 1,
+          "visual_vectors": 0,
+          "expected_text_vectors": 1,
+          "expected_visual_vectors": 0,
+          "partial_elements": 0,
+          "status": "indexed"
+        },
+        "generated_text_vectors": 1,
+        "generated_visual_vectors": 0,
+        "generated_descriptions": 0,
+        "cached_text_vectors": 0,
+        "seconds": 13.134,
+        "ingestion_reused": false
+      },
+      "duplicate_status": "already_indexed",
+      "duplicate": {
+        "status": "already_indexed",
+        "document_id": "doc_71342ca250c8d73634d2e963e0cbfb16303126f50a23e3dab29bbccc05a1a139",
+        "document": {
+          "document_id": "doc_71342ca250c8d73634d2e963e0cbfb16303126f50a23e3dab29bbccc05a1a139",
+          "fingerprint": "71342ca250c8d73634d2e963e0cbfb16303126f50a23e3dab29bbccc05a1a139",
+          "title": "p6-verification.pdf",
+          "pages": 1,
+          "elements": 1,
+          "text_vectors": 1,
+          "visual_vectors": 0,
+          "expected_text_vectors": 1,
+          "expected_visual_vectors": 0,
+          "partial_elements": 0,
+          "status": "indexed"
+        },
+        "seconds": 0.055,
+        "generated_text_vectors": 0,
+        "generated_visual_vectors": 0,
+        "generated_descriptions": 0
+      },
+      "fixture_deleted": true,
+      "original_document_counts_unchanged": true,
+      "local_fixture_cache_kept_for_recovery": true
+    },
+    "classic_text": {
+      "actual_execution": true,
+      "mode": "Classique",
+      "question": "Quel score BLEU anglais-allemand est indiqué pour Transformer (big) dans le Tableau 2 ?",
+      "response": {
+        "status": "answered",
+        "answer": "Le score BLEU anglais-allemand pour Transformer (big) est de 28.4, selon la table du document.",
+        "citations": [
+          {
+            "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+            "claim": "Transformer (big) a un score BLEU EN-DE de 28.4.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 8,
+            "element_type": "table",
+            "extraction_status": "partial",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/tables/9e0bed82de729b6d84a9aed1f1ba9214.png"
+          }
+        ],
+        "uncertainties": [
+          "Un tableau cité est partiellement extrait ; les cellules absentes ne sont pas reconstituées."
+        ],
+        "clarification_question": null,
+        "proposed_action": null
+      },
+      "diagnostics": {
+        "retrieved_evidence_ids": [
+          "211b1391f59ef178af6a4da582bfc33c",
+          "5e351244e7619a85ccf82146860fb237",
+          "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "9e0bed82de729b6d84a9aed1f1ba9214",
+          "fb07834bd5c750830139bac79b3afcb4",
+          "ffef6a68057b3b813f346e92b237c2e1"
+        ],
+        "context": {
+          "selected_evidence_ids": [
+            "9e0bed82de729b6d84a9aed1f1ba9214",
+            "fb07834bd5c750830139bac79b3afcb4",
+            "5e351244e7619a85ccf82146860fb237"
+          ],
+          "context_chars": 3616,
+          "image_count": 1,
+          "images": [
+            {
+              "image_index": 1,
+              "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+              "role": "original_source_crop",
+              "original_sha256": "ef4e83c954584fe244041cb196ff6ed9688b0561f9200633cff914e01ffdb550",
+              "prepared_sha256": "f5737ba191b4bc9f33abd0010c9b6092a63823f939d58c6bbe6365f4df765ff6",
+              "original_size": [
+                806,
+                357
+              ],
+              "prepared_size": [
+                512,
+                227
+              ]
+            }
+          ],
+          "extraction_status": {
+            "9e0bed82de729b6d84a9aed1f1ba9214": "partial",
+            "fb07834bd5c750830139bac79b3afcb4": "complete",
+            "5e351244e7619a85ccf82146860fb237": "complete"
+          }
+        },
+        "generation": {
+          "model_calls": 1,
+          "citation_validation": "passed",
+          "semantic_support": "identifier_and_access_checks_only; human_semantic_review_required",
+          "resources": {
+            "wall_seconds": 11.246,
+            "sample_count": 7,
+            "sampling_interval_seconds": 2,
+            "sampled_peak_gpu_memory_mib": 4554,
+            "sampled_peak_gpu_utilization_percent": 100,
+            "minimum_available_ram_bytes": 5229072384,
+            "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+          },
+          "prompt_version": "maintidoc-rag-fr-v2",
+          "prompt_sha256": "769774730542e0ab138d4f5f8eda13e3346e2d0d2f28645f07ac7a8f5a07adbf",
+          "model_identifier": "qwen3-vl:4b-instruct-q4_K_M",
+          "model_digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+          "generation_settings": {
+            "num_ctx": 4096,
+            "num_predict": 640,
+            "temperature": 0.0,
+            "seed": 42,
+            "max_generation_attempts": 2
+          },
+          "original_images_supplied": 1,
+          "attempts": [
+            {
+              "model": "qwen3-vl:4b-instruct-q4_K_M",
+              "done_reason": "stop",
+              "prompt_eval_count": 2906,
+              "eval_count": 146,
+              "total_duration": 11095969400,
+              "load_duration": 7141719400,
+              "eval_duration": 2156187000,
+              "attempt": 1,
+              "wall_seconds": 11.113,
+              "validation": "passed",
+              "output_sha256": "83dae7caea4c070d6887e87ddb9b7d9ef07e7a5ccb3e12e908bacbd238c7ebd7"
+            }
+          ]
+        },
+        "security": {
+          "decisions": [
+            {
+              "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "4ec90b26f94398b57ec820c43c58620a00b91a9db4ef6ed42055a03da4e83d9d"
+            },
+            {
+              "evidence_id": "fb07834bd5c750830139bac79b3afcb4",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "334e5cc45d3e650a9f9d2ed28ed753544aa583c57953314d056b865d39d47036"
+            },
+            {
+              "evidence_id": "5e351244e7619a85ccf82146860fb237",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "bef2de389b54283c29e4a7e57eecc386c41d79c40ad21acbaa2db62f0f8676a5"
+            }
+          ],
+          "quarantined_count": 0,
+          "policy": "whole-record conservative quarantine; originals unchanged; heuristic scanner not a universal detector"
+        },
+        "output_policy": {
+          "decision": "included",
+          "reason_codes": []
+        }
+      },
+      "seconds": 40.535,
+      "AppTest_submit_and_render_seconds": 41.565,
+      "source_pages": [
+        8
+      ],
+      "sources": [
+        {
+          "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+          "page": 8,
+          "document_title": "attention is all you need.pdf",
+          "type": "table",
+          "status": "partial",
+          "image_displayed": true
+        }
+      ],
+      "displayed_images": 1,
+      "status": "answered",
+      "AppTest_exceptions": 0,
+      "ordinary_rerun_inference_count": 1
+    },
+    "agentic_text": {
+      "actual_execution": true,
+      "mode": "Agentique",
+      "question": "Combien de couches contient l'encodeur du Transformer ?",
+      "response": {
+        "status": "answered",
+        "answer": "L'encodeur du Transformer contient 6 couches, comme indiqué dans la table (evidence_id: 741fcfc87d7b1057b1f6c7b8ea636c8c). Chaque couche est identique et composée de deux sous-couches (evidence_id: dddfa6d245a168912ae952d2eb458e53).",
+        "citations": [
+          {
+            "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "claim": "Le modèle Transformer (base) a N=6 couches dans l'encodeur.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 9,
+            "element_type": "table",
+            "extraction_status": "partial",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/tables/741fcfc87d7b1057b1f6c7b8ea636c8c.png"
+          },
+          {
+            "evidence_id": "dddfa6d245a168912ae952d2eb458e53",
+            "claim": "L'encodeur est constitué d'un empilement de N=6 couches identiques.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 2,
+            "element_type": "text",
+            "extraction_status": "complete",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/text/page-002.txt"
+          }
+        ],
+        "uncertainties": [
+          "Un tableau cité est partiellement extrait ; les cellules absentes ne sont pas reconstituées."
+        ],
+        "clarification_question": null,
+        "proposed_action": null
+      },
+      "diagnostics": {
+        "phase_order": [
+          "planner",
+          "planner_unloaded",
+          "retrieval_encoders_released",
+          "database_reads_closed",
+          "generation"
+        ],
+        "tools": [
+          {
+            "order": 1,
+            "tool": "search_text",
+            "started_at_request_seconds": 6.125,
+            "query_sha256": "ea7d85cd3ceaf73411aa9ec1a8dc0b2ddcc969a843908af51b65781a17b5d1fe",
+            "query_chars": 45,
+            "outcome": "completed",
+            "evidence_ids": [
+              "dddfa6d245a168912ae952d2eb458e53",
+              "f762a45cb85a908104bf90db99619ee4",
+              "ffa02f5f1215022154fb05a3fea670c1",
+              "7030a997af212b68277ae54cfe00ebd5",
+              "ddf88974155f2c930a4dfa80555c8799"
+            ],
+            "result_count": 5,
+            "channel": "text",
+            "wall_seconds": 8.255
+          },
+          {
+            "order": 2,
+            "tool": "search_tables",
+            "started_at_request_seconds": 14.375,
+            "query_sha256": "7be327a97a18851fe1b0479bc52fb3b5f189df76e85d434593ff91ac585b52a8",
+            "query_chars": 47,
+            "outcome": "completed",
+            "evidence_ids": [
+              "741fcfc87d7b1057b1f6c7b8ea636c8c",
+              "9e0bed82de729b6d84a9aed1f1ba9214",
+              "ffef6a68057b3b813f346e92b237c2e1"
+            ],
+            "result_count": 3,
+            "channel": "table",
+            "wall_seconds": 7.704
+          }
+        ],
+        "external_tracing": false,
+        "native_tool_calling": true,
+        "planner": {
+          "mode": "native_create_agent",
+          "prompt_version": "maintidoc-agent-search-fr-v1",
+          "external_tracing": false,
+          "tool_results_returned_to_planner": false,
+          "search_agent_answer_accepted": false,
+          "usage_metadata": {
+            "input_tokens": 845,
+            "output_tokens": 58,
+            "total_tokens": 903
+          },
+          "prompt_sha256": "487bcf228d11716f90758ab85347d545af3ccbf0c6051360f90679ee1940faaf",
+          "assistant_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "done_reason": "stop",
+          "native_model_calls": 1,
+          "selected_tools": [
+            "search_text",
+            "search_tables"
+          ],
+          "wall_seconds": 5.992
+        },
+        "context": {
+          "selected_evidence_ids": [
+            "dddfa6d245a168912ae952d2eb458e53",
+            "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "9e0bed82de729b6d84a9aed1f1ba9214",
+            "f762a45cb85a908104bf90db99619ee4"
+          ],
+          "context_chars": 6789,
+          "image_count": 0,
+          "images": [],
+          "extraction_status": {
+            "dddfa6d245a168912ae952d2eb458e53": "complete",
+            "741fcfc87d7b1057b1f6c7b8ea636c8c": "partial",
+            "9e0bed82de729b6d84a9aed1f1ba9214": "partial",
+            "f762a45cb85a908104bf90db99619ee4": "complete"
+          }
+        },
+        "retrieved_evidence_ids": [
+          "7030a997af212b68277ae54cfe00ebd5",
+          "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "9e0bed82de729b6d84a9aed1f1ba9214",
+          "dddfa6d245a168912ae952d2eb458e53",
+          "ddf88974155f2c930a4dfa80555c8799",
+          "f762a45cb85a908104bf90db99619ee4",
+          "ffa02f5f1215022154fb05a3fea670c1",
+          "ffef6a68057b3b813f346e92b237c2e1"
+        ],
+        "fusion": [
+          {
+            "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "rrf_score": 0.01639344262295082,
+            "contributors": [
+              {
+                "channel": "table",
+                "rank": 1,
+                "original_element_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+                "similarity": 0.5290435867931605,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_table"
+              }
+            ],
+            "fused_rank": 1
+          },
+          {
+            "evidence_id": "dddfa6d245a168912ae952d2eb458e53",
+            "rrf_score": 0.01639344262295082,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 1,
+                "original_element_id": "dddfa6d245a168912ae952d2eb458e53",
+                "similarity": 0.5831116090350394,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 2
+          },
+          {
+            "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+            "rrf_score": 0.016129032258064516,
+            "contributors": [
+              {
+                "channel": "table",
+                "rank": 2,
+                "original_element_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+                "similarity": 0.5249815896142486,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_table"
+              }
+            ],
+            "fused_rank": 3
+          },
+          {
+            "evidence_id": "f762a45cb85a908104bf90db99619ee4",
+            "rrf_score": 0.016129032258064516,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 2,
+                "original_element_id": "f762a45cb85a908104bf90db99619ee4",
+                "similarity": 0.571212376879909,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 4
+          },
+          {
+            "evidence_id": "ffa02f5f1215022154fb05a3fea670c1",
+            "rrf_score": 0.015873015873015872,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 3,
+                "original_element_id": "ffa02f5f1215022154fb05a3fea670c1",
+                "similarity": 0.5579128265380859,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 5
+          },
+          {
+            "evidence_id": "ffef6a68057b3b813f346e92b237c2e1",
+            "rrf_score": 0.015873015873015872,
+            "contributors": [
+              {
+                "channel": "table",
+                "rank": 3,
+                "original_element_id": "ffef6a68057b3b813f346e92b237c2e1",
+                "similarity": 0.44255435124363685,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 6
+          },
+          {
+            "evidence_id": "7030a997af212b68277ae54cfe00ebd5",
+            "rrf_score": 0.015625,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 4,
+                "original_element_id": "7030a997af212b68277ae54cfe00ebd5",
+                "similarity": 0.5473241479799669,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 7
+          },
+          {
+            "evidence_id": "ddf88974155f2c930a4dfa80555c8799",
+            "rrf_score": 0.015384615384615385,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 5,
+                "original_element_id": "ddf88974155f2c930a4dfa80555c8799",
+                "similarity": 0.5451071858406067,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 8
+          }
+        ],
+        "context_wall_seconds": 0.063,
+        "database_reads_completed_before_generation": true,
+        "generation": {
+          "model_calls": 1,
+          "citation_validation": "passed",
+          "semantic_support": "identifier_and_access_checks_only; human_semantic_review_required",
+          "resources": {
+            "wall_seconds": 8.797,
+            "sample_count": 6,
+            "sampling_interval_seconds": 2,
+            "sampled_peak_gpu_memory_mib": 4442,
+            "sampled_peak_gpu_utilization_percent": 89,
+            "minimum_available_ram_bytes": 5535662080,
+            "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+          },
+          "prompt_version": "maintidoc-rag-fr-v2",
+          "prompt_sha256": "769774730542e0ab138d4f5f8eda13e3346e2d0d2f28645f07ac7a8f5a07adbf",
+          "model_identifier": "qwen3-vl:4b-instruct-q4_K_M",
+          "model_digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+          "generation_settings": {
+            "num_ctx": 4096,
+            "num_predict": 640,
+            "temperature": 0.0,
+            "seed": 42,
+            "max_generation_attempts": 2
+          },
+          "original_images_supplied": 0,
+          "attempts": [
+            {
+              "model": "qwen3-vl:4b-instruct-q4_K_M",
+              "done_reason": "stop",
+              "prompt_eval_count": 2604,
+              "eval_count": 260,
+              "total_duration": 8659955500,
+              "load_duration": 3872428200,
+              "eval_duration": 3727729000,
+              "attempt": 1,
+              "wall_seconds": 8.664,
+              "validation": "passed",
+              "output_sha256": "e06b5c484936283134d7b466e4583181af43331398b3b2ce698d0bcf6a834213"
+            }
+          ],
+          "wall_seconds_including_cleanup": 9.089,
+          "cleanup_error": null
+        },
+        "output_policy": {
+          "decision": "included",
+          "reason_codes": []
+        },
+        "branch": "evidence_generation",
+        "security": {
+          "decisions": [
+            {
+              "evidence_id": "dddfa6d245a168912ae952d2eb458e53",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "0435b86bc178691d88e01a1ac6f2a06e7df60536c54c23f6a1a5c388a214d98d"
+            },
+            {
+              "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "6b3199d0ad24913054d8db1c5a3131d31558497e69bcd53cc6933aea41b0fe7d"
+            },
+            {
+              "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "afb0e3b1fca336fb482f2458248e6929696c1a7608028110039121e143bb06fc"
+            },
+            {
+              "evidence_id": "f762a45cb85a908104bf90db99619ee4",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "42c87cd0fdc67fe90e05201170296168cecd7c961e1051b0e3fd8b5c316b218d"
+            }
+          ],
+          "quarantined_count": 0,
+          "policy": "whole-record conservative quarantine; originals unchanged; heuristic scanner not a universal detector"
+        },
+        "budget": {
+          "limits": {
+            "max_tool_calls": 4,
+            "max_model_calls": 6,
+            "processing_seconds": 60.0
+          },
+          "elapsed_seconds": 31.563,
+          "remaining_seconds": 28.437,
+          "model_calls": 4,
+          "tool_attempts": 2,
+          "expired": false,
+          "events": [
+            {
+              "kind": "model_admission",
+              "purpose": "search_planner",
+              "number": 1,
+              "elapsed_seconds": 0.906
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "bge_embedding",
+              "number": 2,
+              "elapsed_seconds": 6.422
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "bge_embedding",
+              "number": 3,
+              "elapsed_seconds": 14.688
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "final_generation",
+              "number": 4,
+              "elapsed_seconds": 22.484
+            }
+          ],
+          "timeout_semantics": "Cooperative admission plus remaining-time HTTP timeouts; GPU kernels/cleanup are not forcibly cancelled. No hard wall-clock guarantee."
+        },
+        "resources": {
+          "wall_seconds": 31.555,
+          "sample_count": 17,
+          "sampling_interval_seconds": 2,
+          "sampled_peak_gpu_memory_mib": 4442,
+          "sampled_peak_gpu_utilization_percent": 88,
+          "minimum_available_ram_bytes": 5531865088,
+          "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+        },
+        "total_seconds": 31.555
+      },
+      "seconds": 31.884,
+      "AppTest_submit_and_render_seconds": 32.865,
+      "source_pages": [
+        2,
+        9
+      ],
+      "sources": [
+        {
+          "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "page": 9,
+          "document_title": "attention is all you need.pdf",
+          "type": "table",
+          "status": "partial",
+          "image_displayed": true
+        },
+        {
+          "evidence_id": "dddfa6d245a168912ae952d2eb458e53",
+          "page": 2,
+          "document_title": "attention is all you need.pdf",
+          "type": "text",
+          "status": "complete",
+          "image_displayed": false
+        }
+      ],
+      "displayed_images": 1,
+      "status": "answered",
+      "AppTest_exceptions": 0,
+      "reset_verified": true,
+      "history_used_as_model_context": false
+    },
+    "image_question": {
+      "actual_execution": true,
+      "mode": "Agentique",
+      "question": "Quel élément du corpus ressemble à l’image jointe ? Décris brièvement ses deux panneaux.",
+      "response": {
+        "status": "answered",
+        "answer": "L'image montre deux panneaux : (gauche) l'attention à produit scalaire, avec Q, K, V et opérations comme MatMul, Scale, SoftMax. (droite) L’attention multi-tête, composée de plusieurs couches parallèles via Concat et Linear. La légende confirme que le panneau droit est constitué d'attention en parallèle.",
+        "citations": [
+          {
+            "evidence_id": "e1e704adc76951cfe6841247109f7448",
+            "claim": "Extrait documentaire conservé localement ; non redistribué.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 4,
+            "element_type": "image",
+            "extraction_status": "complete",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/images/e1e704adc76951cfe6841247109f7448-figure.png"
+          }
+        ],
+        "uncertainties": [],
+        "clarification_question": null,
+        "proposed_action": null
+      },
+      "diagnostics": {
+        "phase_order": [
+          "planner",
+          "planner_unloaded",
+          "retrieval_encoders_released",
+          "database_reads_closed",
+          "generation"
+        ],
+        "tools": [
+          {
+            "order": 1,
+            "tool": "search_similar_images",
+            "started_at_request_seconds": 6.187,
+            "query_sha256": "fdf67c827fbe348311b48641a53cf18be15f79185c86f4953f2cb4923940041f",
+            "query_chars": 46,
+            "outcome": "completed",
+            "evidence_ids": [
+              "e1e704adc76951cfe6841247109f7448",
+              "ffa02f5f1215022154fb05a3fea670c1",
+              "ffef6a68057b3b813f346e92b237c2e1"
+            ],
+            "result_count": 3,
+            "channel": "image",
+            "wall_seconds": 3.315
+          },
+          {
+            "order": 2,
+            "tool": "search_text",
+            "started_at_request_seconds": 9.516,
+            "query_sha256": "97619ab4735483fc205f1e5538c3bdf59cb374ac8bfb59e21cde94dbcb15b862",
+            "query_chars": 52,
+            "outcome": "completed",
+            "evidence_ids": [
+              "e1e704adc76951cfe6841247109f7448",
+              "9e0bed82de729b6d84a9aed1f1ba9214",
+              "741fcfc87d7b1057b1f6c7b8ea636c8c",
+              "ffef6a68057b3b813f346e92b237c2e1",
+              "ffa02f5f1215022154fb05a3fea670c1"
+            ],
+            "result_count": 5,
+            "channel": "text",
+            "wall_seconds": 9.442
+          }
+        ],
+        "external_tracing": false,
+        "native_tool_calling": true,
+        "planner": {
+          "mode": "native_create_agent",
+          "prompt_version": "maintidoc-agent-search-fr-v1",
+          "external_tracing": false,
+          "tool_results_returned_to_planner": false,
+          "search_agent_answer_accepted": false,
+          "usage_metadata": {
+            "input_tokens": 858,
+            "output_tokens": 65,
+            "total_tokens": 923
+          },
+          "prompt_sha256": "487bcf228d11716f90758ab85347d545af3ccbf0c6051360f90679ee1940faaf",
+          "assistant_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "done_reason": "stop",
+          "native_model_calls": 1,
+          "selected_tools": [
+            "search_similar_images",
+            "search_text"
+          ],
+          "wall_seconds": 6.067
+        },
+        "context": {
+          "selected_evidence_ids": [
+            "e1e704adc76951cfe6841247109f7448",
+            "ffa02f5f1215022154fb05a3fea670c1",
+            "ffef6a68057b3b813f346e92b237c2e1"
+          ],
+          "context_chars": 2714,
+          "image_count": 1,
+          "images": [
+            {
+              "image_index": 1,
+              "evidence_id": "e1e704adc76951cfe6841247109f7448",
+              "role": "user_image_matching_source",
+              "original_sha256": "6f545e919899f8c12267758b929627f67a5141a053d1bbf4dcc0d1293ed3056d",
+              "prepared_sha256": "78379ead6e77b682b4d0aa844b3bd00b4f1a6b103da0eed77cdc9670f34bd157",
+              "original_size": [
+                804,
+                461
+              ],
+              "prepared_size": [
+                512,
+                294
+              ]
+            }
+          ],
+          "extraction_status": {
+            "e1e704adc76951cfe6841247109f7448": "complete",
+            "ffa02f5f1215022154fb05a3fea670c1": "complete",
+            "ffef6a68057b3b813f346e92b237c2e1": "partial"
+          }
+        },
+        "retrieved_evidence_ids": [
+          "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "9e0bed82de729b6d84a9aed1f1ba9214",
+          "e1e704adc76951cfe6841247109f7448",
+          "ffa02f5f1215022154fb05a3fea670c1",
+          "ffef6a68057b3b813f346e92b237c2e1"
+        ],
+        "fusion": [
+          {
+            "evidence_id": "e1e704adc76951cfe6841247109f7448",
+            "rrf_score": 0.03278688524590164,
+            "contributors": [
+              {
+                "channel": "image",
+                "rank": 1,
+                "original_element_id": "e1e704adc76951cfe6841247109f7448",
+                "similarity": 1.0,
+                "space_id": "401338090121e41a9804259bd4b8d115b9a56ef046b36f47fe853384a44a3a23",
+                "modality": "visual",
+                "representation": "visual"
+              },
+              {
+                "channel": "text",
+                "rank": 1,
+                "original_element_id": "e1e704adc76951cfe6841247109f7448",
+                "similarity": 0.4848726689815521,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 1
+          },
+          {
+            "evidence_id": "ffa02f5f1215022154fb05a3fea670c1",
+            "rrf_score": 0.0315136476426799,
+            "contributors": [
+              {
+                "channel": "image",
+                "rank": 2,
+                "original_element_id": "ffa02f5f1215022154fb05a3fea670c1",
+                "similarity": 0.8137080184395317,
+                "space_id": "401338090121e41a9804259bd4b8d115b9a56ef046b36f47fe853384a44a3a23",
+                "modality": "visual",
+                "representation": "visual"
+              },
+              {
+                "channel": "text",
+                "rank": 5,
+                "original_element_id": "ffa02f5f1215022154fb05a3fea670c1",
+                "similarity": 0.4704495966434479,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 2
+          },
+          {
+            "evidence_id": "ffef6a68057b3b813f346e92b237c2e1",
+            "rrf_score": 0.03149801587301587,
+            "contributors": [
+              {
+                "channel": "image",
+                "rank": 3,
+                "original_element_id": "ffef6a68057b3b813f346e92b237c2e1",
+                "similarity": 0.6630912027900706,
+                "space_id": "401338090121e41a9804259bd4b8d115b9a56ef046b36f47fe853384a44a3a23",
+                "modality": "visual",
+                "representation": "visual"
+              },
+              {
+                "channel": "text",
+                "rank": 4,
+                "original_element_id": "ffef6a68057b3b813f346e92b237c2e1",
+                "similarity": 0.4718613309777584,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 3
+          },
+          {
+            "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+            "rrf_score": 0.016129032258064516,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 2,
+                "original_element_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+                "similarity": 0.484845370054245,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 4
+          },
+          {
+            "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "rrf_score": 0.015873015873015872,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 3,
+                "original_element_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+                "similarity": 0.4773606800246444,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 5
+          }
+        ],
+        "context_wall_seconds": 0.092,
+        "database_reads_completed_before_generation": true,
+        "generation": {
+          "model_calls": 1,
+          "citation_validation": "passed",
+          "semantic_support": "identifier_and_access_checks_only; human_semantic_review_required",
+          "resources": {
+            "wall_seconds": 9.228,
+            "sample_count": 6,
+            "sampling_interval_seconds": 2,
+            "sampled_peak_gpu_memory_mib": 4552,
+            "sampled_peak_gpu_utilization_percent": 100,
+            "minimum_available_ram_bytes": 5159387136,
+            "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+          },
+          "prompt_version": "maintidoc-rag-fr-v2",
+          "prompt_sha256": "769774730542e0ab138d4f5f8eda13e3346e2d0d2f28645f07ac7a8f5a07adbf",
+          "model_identifier": "qwen3-vl:4b-instruct-q4_K_M",
+          "model_digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+          "generation_settings": {
+            "num_ctx": 4096,
+            "num_predict": 640,
+            "temperature": 0.0,
+            "seed": 42,
+            "max_generation_attempts": 2
+          },
+          "original_images_supplied": 1,
+          "attempts": [
+            {
+              "model": "qwen3-vl:4b-instruct-q4_K_M",
+              "done_reason": "stop",
+              "prompt_eval_count": 2549,
+              "eval_count": 190,
+              "total_duration": 9101347400,
+              "load_duration": 4600953200,
+              "eval_duration": 2812668000,
+              "attempt": 1,
+              "wall_seconds": 9.105,
+              "validation": "passed",
+              "output_sha256": "5037da4507cde36ceffa178a231fdb8e8da61af7af4374d3a5918c812072196a"
+            }
+          ],
+          "wall_seconds_including_cleanup": 9.52,
+          "cleanup_error": null
+        },
+        "output_policy": {
+          "decision": "included",
+          "reason_codes": []
+        },
+        "branch": "evidence_generation",
+        "security": {
+          "decisions": [
+            {
+              "evidence_id": "e1e704adc76951cfe6841247109f7448",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "0e7898af2a8686ebf827df837d205a196a5feba8d2c12d7c3763c6cb3d0463f2"
+            },
+            {
+              "evidence_id": "ffa02f5f1215022154fb05a3fea670c1",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "c85fa177f730fcfd107a846cdcd1812e6682f53981062139e829ff96125fff94"
+            },
+            {
+              "evidence_id": "ffef6a68057b3b813f346e92b237c2e1",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "e5e50e36e257e2f7ed66122e8c0b5a4d4645f8bad4e25d943f0caf67e2f1c5dd"
+            }
+          ],
+          "quarantined_count": 0,
+          "policy": "whole-record conservative quarantine; originals unchanged; heuristic scanner not a universal detector"
+        },
+        "budget": {
+          "limits": {
+            "max_tool_calls": 4,
+            "max_model_calls": 6,
+            "processing_seconds": 60.0
+          },
+          "elapsed_seconds": 28.891,
+          "remaining_seconds": 31.109,
+          "model_calls": 4,
+          "tool_attempts": 2,
+          "expired": false,
+          "events": [
+            {
+              "kind": "model_admission",
+              "purpose": "search_planner",
+              "number": 1,
+              "elapsed_seconds": 0.906
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "clip_embedding",
+              "number": 2,
+              "elapsed_seconds": 6.187
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "bge_embedding",
+              "number": 3,
+              "elapsed_seconds": 9.766
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "final_generation",
+              "number": 4,
+              "elapsed_seconds": 19.375
+            }
+          ],
+          "timeout_semantics": "Cooperative admission plus remaining-time HTTP timeouts; GPU kernels/cleanup are not forcibly cancelled. No hard wall-clock guarantee."
+        },
+        "resources": {
+          "wall_seconds": 28.882,
+          "sample_count": 15,
+          "sampling_interval_seconds": 2,
+          "sampled_peak_gpu_memory_mib": 4552,
+          "sampled_peak_gpu_utilization_percent": 100,
+          "minimum_available_ram_bytes": 4917477376,
+          "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+        },
+        "total_seconds": 28.882
+      },
+      "seconds": 29.248,
+      "AppTest_submit_and_render_seconds": 30.215,
+      "source_pages": [
+        4
+      ],
+      "sources": [
+        {
+          "evidence_id": "e1e704adc76951cfe6841247109f7448",
+          "page": 4,
+          "document_title": "attention is all you need.pdf",
+          "type": "image",
+          "status": "complete",
+          "image_displayed": true
+        }
+      ],
+      "displayed_images": 2,
+      "status": "answered",
+      "AppTest_exceptions": 0,
+      "uploaded_image_sha256": "6f545e919899f8c12267758b929627f67a5141a053d1bbf4dcc0d1293ed3056d"
+    },
+    "unsupported_question": {
+      "actual_execution": true,
+      "mode": "Agentique",
+      "question": "Quelle pression hydraulique dois-je régler pour remédier à une surchauffe de la pompe P-17 ?",
+      "response": {
+        "status": "answered",
+        "answer": "Aucune preuve ne mentionne la pression hydraulique ou la pompe P-17. Les données fournies concernent un modèle Transformer, pas une pompe hydraulique.",
+        "citations": [
+          {
+            "evidence_id": "fee2282728bec1e9a6c444855553084f",
+            "claim": "Document scientifique sur l'optimisation du Transformer.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 7,
+            "element_type": "text",
+            "extraction_status": "complete",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/text/page-007.txt"
+          },
+          {
+            "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "claim": "Tableau de variations d'architecture Transformer avec paramètres comme Pdrop et ϵls.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 9,
+            "element_type": "table",
+            "extraction_status": "partial",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/tables/741fcfc87d7b1057b1f6c7b8ea636c8c.png"
+          },
+          {
+            "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+            "claim": "Comparaison des modèles sur BLEU et coût de formation, sans référence à la pompe P-17.",
+            "claim_type": "documented_fact",
+            "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+            "document_name": "attention is all you need.pdf",
+            "page_number": 8,
+            "element_type": "table",
+            "extraction_status": "partial",
+            "asset_path": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8/tables/9e0bed82de729b6d84a9aed1f1ba9214.png"
+          }
+        ],
+        "uncertainties": [
+          "Un tableau cité est partiellement extrait ; les cellules absentes ne sont pas reconstituées."
+        ],
+        "clarification_question": null,
+        "proposed_action": null
+      },
+      "diagnostics": {
+        "phase_order": [
+          "planner",
+          "planner_unloaded",
+          "retrieval_encoders_released",
+          "database_reads_closed",
+          "generation"
+        ],
+        "tools": [
+          {
+            "order": 1,
+            "tool": "search_text",
+            "started_at_request_seconds": 6.063,
+            "query_sha256": "a3435e3a60a9462466a604b0e9ae9dd5a6fbcf52dd6d5173ba221f6301ca913d",
+            "query_chars": 66,
+            "outcome": "completed",
+            "evidence_ids": [
+              "fee2282728bec1e9a6c444855553084f",
+              "211b1391f59ef178af6a4da582bfc33c",
+              "741fcfc87d7b1057b1f6c7b8ea636c8c",
+              "fb07834bd5c750830139bac79b3afcb4",
+              "ffa02f5f1215022154fb05a3fea670c1"
+            ],
+            "result_count": 5,
+            "channel": "text",
+            "wall_seconds": 8.118
+          },
+          {
+            "order": 2,
+            "tool": "search_tables",
+            "started_at_request_seconds": 14.188,
+            "query_sha256": "ac4815a6fdaabdb561d4ab7fcb893d4322c62f55fbfd0a6f37123a498dd9608c",
+            "query_chars": 60,
+            "outcome": "completed",
+            "evidence_ids": [
+              "741fcfc87d7b1057b1f6c7b8ea636c8c",
+              "9e0bed82de729b6d84a9aed1f1ba9214",
+              "ffef6a68057b3b813f346e92b237c2e1"
+            ],
+            "result_count": 3,
+            "channel": "table",
+            "wall_seconds": 8.221
+          }
+        ],
+        "external_tracing": false,
+        "native_tool_calling": true,
+        "planner": {
+          "mode": "native_create_agent",
+          "prompt_version": "maintidoc-agent-search-fr-v1",
+          "external_tracing": false,
+          "tool_results_returned_to_planner": false,
+          "search_agent_answer_accepted": false,
+          "usage_metadata": {
+            "input_tokens": 862,
+            "output_tokens": 75,
+            "total_tokens": 937
+          },
+          "prompt_sha256": "487bcf228d11716f90758ab85347d545af3ccbf0c6051360f90679ee1940faaf",
+          "assistant_content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "done_reason": "stop",
+          "native_model_calls": 1,
+          "selected_tools": [
+            "search_text",
+            "search_tables"
+          ],
+          "wall_seconds": 5.941
+        },
+        "context": {
+          "selected_evidence_ids": [
+            "fee2282728bec1e9a6c444855553084f",
+            "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "211b1391f59ef178af6a4da582bfc33c",
+            "9e0bed82de729b6d84a9aed1f1ba9214"
+          ],
+          "context_chars": 6907,
+          "image_count": 0,
+          "images": [],
+          "extraction_status": {
+            "fee2282728bec1e9a6c444855553084f": "complete",
+            "741fcfc87d7b1057b1f6c7b8ea636c8c": "partial",
+            "211b1391f59ef178af6a4da582bfc33c": "complete",
+            "9e0bed82de729b6d84a9aed1f1ba9214": "partial"
+          }
+        },
+        "retrieved_evidence_ids": [
+          "211b1391f59ef178af6a4da582bfc33c",
+          "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "9e0bed82de729b6d84a9aed1f1ba9214",
+          "fb07834bd5c750830139bac79b3afcb4",
+          "fee2282728bec1e9a6c444855553084f",
+          "ffa02f5f1215022154fb05a3fea670c1",
+          "ffef6a68057b3b813f346e92b237c2e1"
+        ],
+        "fusion": [
+          {
+            "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+            "rrf_score": 0.032266458495966696,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 3,
+                "original_element_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+                "similarity": 0.3821252584457424,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_table"
+              },
+              {
+                "channel": "table",
+                "rank": 1,
+                "original_element_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+                "similarity": 0.3897694283586406,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_table"
+              }
+            ],
+            "fused_rank": 1
+          },
+          {
+            "evidence_id": "fee2282728bec1e9a6c444855553084f",
+            "rrf_score": 0.01639344262295082,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 1,
+                "original_element_id": "fee2282728bec1e9a6c444855553084f",
+                "similarity": 0.39810261737688746,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 2
+          },
+          {
+            "evidence_id": "211b1391f59ef178af6a4da582bfc33c",
+            "rrf_score": 0.016129032258064516,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 2,
+                "original_element_id": "211b1391f59ef178af6a4da582bfc33c",
+                "similarity": 0.3849889177097181,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 3
+          },
+          {
+            "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+            "rrf_score": 0.016129032258064516,
+            "contributors": [
+              {
+                "channel": "table",
+                "rank": 2,
+                "original_element_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+                "similarity": 0.366370848797015,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_table"
+              }
+            ],
+            "fused_rank": 4
+          },
+          {
+            "evidence_id": "ffef6a68057b3b813f346e92b237c2e1",
+            "rrf_score": 0.015873015873015872,
+            "contributors": [
+              {
+                "channel": "table",
+                "rank": 3,
+                "original_element_id": "ffef6a68057b3b813f346e92b237c2e1",
+                "similarity": 0.3310190837967948,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_table"
+              }
+            ],
+            "fused_rank": 5
+          },
+          {
+            "evidence_id": "fb07834bd5c750830139bac79b3afcb4",
+            "rrf_score": 0.015625,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 4,
+                "original_element_id": "fb07834bd5c750830139bac79b3afcb4",
+                "similarity": 0.37751526370553656,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "extracted_text"
+              }
+            ],
+            "fused_rank": 6
+          },
+          {
+            "evidence_id": "ffa02f5f1215022154fb05a3fea670c1",
+            "rrf_score": 0.015384615384615385,
+            "contributors": [
+              {
+                "channel": "text",
+                "rank": 5,
+                "original_element_id": "ffa02f5f1215022154fb05a3fea670c1",
+                "similarity": 0.37387148297599127,
+                "space_id": "a32015e29d214d0c67aef26581474c3823bf4ca01605c5ccc3473757d4c8dfa7",
+                "modality": "text",
+                "representation": "generated_description"
+              }
+            ],
+            "fused_rank": 7
+          }
+        ],
+        "context_wall_seconds": 0.081,
+        "database_reads_completed_before_generation": true,
+        "generation": {
+          "model_calls": 1,
+          "citation_validation": "passed",
+          "semantic_support": "identifier_and_access_checks_only; human_semantic_review_required",
+          "resources": {
+            "wall_seconds": 8.58,
+            "sample_count": 6,
+            "sampling_interval_seconds": 2,
+            "sampled_peak_gpu_memory_mib": 4442,
+            "sampled_peak_gpu_utilization_percent": 80,
+            "minimum_available_ram_bytes": 5754372096,
+            "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+          },
+          "prompt_version": "maintidoc-rag-fr-v2",
+          "prompt_sha256": "769774730542e0ab138d4f5f8eda13e3346e2d0d2f28645f07ac7a8f5a07adbf",
+          "model_identifier": "qwen3-vl:4b-instruct-q4_K_M",
+          "model_digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+          "generation_settings": {
+            "num_ctx": 4096,
+            "num_predict": 640,
+            "temperature": 0.0,
+            "seed": 42,
+            "max_generation_attempts": 2
+          },
+          "original_images_supplied": 0,
+          "attempts": [
+            {
+              "model": "qwen3-vl:4b-instruct-q4_K_M",
+              "done_reason": "stop",
+              "prompt_eval_count": 2700,
+              "eval_count": 251,
+              "total_duration": 8414113800,
+              "load_duration": 3797522700,
+              "eval_duration": 3566644000,
+              "attempt": 1,
+              "wall_seconds": 8.432,
+              "validation": "passed",
+              "output_sha256": "f9787172915fe32c072ce4ec04e847ca7d369eb1feb2b23c4d720c16a0daff5f"
+            }
+          ],
+          "wall_seconds_including_cleanup": 8.873,
+          "cleanup_error": null
+        },
+        "output_policy": {
+          "decision": "included",
+          "reason_codes": []
+        },
+        "branch": "evidence_generation",
+        "security": {
+          "decisions": [
+            {
+              "evidence_id": "fee2282728bec1e9a6c444855553084f",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "196c87bfa95bf59ed77ba68885cb7f10ee84ec4b051ec7cd47d5b215e4946abb"
+            },
+            {
+              "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "0f00b0c4f9c13b45c576a8f402f61a32f6f01de2f627b59a4a93501a98942fc6"
+            },
+            {
+              "evidence_id": "211b1391f59ef178af6a4da582bfc33c",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "f19096b9133df470777b97e073b4b309792a4341b0b17c767f61572612139afb"
+            },
+            {
+              "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+              "decision": "included",
+              "reason_codes": [],
+              "record_sha256": "a337e526a661688c4a867fc2b981ef120d2cdd58427469ec61b3868868f0c027"
+            }
+          ],
+          "quarantined_count": 0,
+          "policy": "whole-record conservative quarantine; originals unchanged; heuristic scanner not a universal detector"
+        },
+        "budget": {
+          "limits": {
+            "max_tool_calls": 4,
+            "max_model_calls": 6,
+            "processing_seconds": 60.0
+          },
+          "elapsed_seconds": 31.672,
+          "remaining_seconds": 28.328,
+          "model_calls": 4,
+          "tool_attempts": 2,
+          "expired": false,
+          "events": [
+            {
+              "kind": "model_admission",
+              "purpose": "search_planner",
+              "number": 1,
+              "elapsed_seconds": 0.922
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "bge_embedding",
+              "number": 2,
+              "elapsed_seconds": 6.36
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "bge_embedding",
+              "number": 3,
+              "elapsed_seconds": 14.469
+            },
+            {
+              "kind": "model_admission",
+              "purpose": "final_generation",
+              "number": 4,
+              "elapsed_seconds": 22.844
+            }
+          ],
+          "timeout_semantics": "Cooperative admission plus remaining-time HTTP timeouts; GPU kernels/cleanup are not forcibly cancelled. No hard wall-clock guarantee."
+        },
+        "resources": {
+          "wall_seconds": 31.682,
+          "sample_count": 17,
+          "sampling_interval_seconds": 2,
+          "sampled_peak_gpu_memory_mib": 4442,
+          "sampled_peak_gpu_utilization_percent": 80,
+          "minimum_available_ram_bytes": 5485297664,
+          "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+        },
+        "total_seconds": 31.682
+      },
+      "seconds": 32.025,
+      "AppTest_submit_and_render_seconds": 33.0,
+      "source_pages": [
+        7,
+        8,
+        9
+      ],
+      "sources": [
+        {
+          "evidence_id": "fee2282728bec1e9a6c444855553084f",
+          "page": 7,
+          "document_title": "attention is all you need.pdf",
+          "type": "text",
+          "status": "complete",
+          "image_displayed": false
+        },
+        {
+          "evidence_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "page": 9,
+          "document_title": "attention is all you need.pdf",
+          "type": "table",
+          "status": "partial",
+          "image_displayed": true
+        },
+        {
+          "evidence_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+          "page": 8,
+          "document_title": "attention is all you need.pdf",
+          "type": "table",
+          "status": "partial",
+          "image_displayed": true
+        }
+      ],
+      "displayed_images": 2,
+      "status": "answered",
+      "AppTest_exceptions": 0,
+      "semantic_check": {
+        "expected_abstention_status": false,
+        "note": "Actual status preserved even if wrong; this UI integration test does not certify semantic correctness or a maintenance setting."
+      }
+    },
+    "private_access": {
+      "actual_execution": true,
+      "status": "denied",
+      "private_document_not_listed": true,
+      "reupload_cannot_change_groups": true,
+      "transaction_rolled_back": true
+    }
+  },
+  "browser": {
+    "url": "http://127.0.0.1:8501/",
+    "initialDocument": "attention is all you need.pdf",
+    "defaultMode": "Agentique",
+    "question": "Combien de têtes d’attention utilise le modèle de base ?",
+    "observedAnswer": "Le modèle de base utilise 8 têtes d’attention (h = 8), avec une dimension de chaque tête égale à 64.",
+    "observedSourcePage": 5,
+    "displayedProcessingSeconds": 30.87,
+    "actualBrowserExecution": true,
+    "responsive": {
+      "mobileWidth": 390,
+      "mobileHeight": 844,
+      "horizontalOverflow": false,
+      "headingVisibleAtTop": true,
+      "sidebarAuto": true
+    },
+    "illustratedCase": {
+      "question": "Explique les mécanismes visibles dans la Figure 2 et cite sa source.",
+      "displayedProcessingSeconds": 49.88,
+      "sourcePages": [
+        4,
+        3
+      ],
+      "originalFigureVisible": true,
+      "selectedTools": [
+        "search_figures",
+        "search_text"
+      ],
+      "toolDurationsSeconds": [
+        15.58,
+        9.67
+      ],
+      "imageLoaded": true
+    },
+    "screenshots": [
+      "results/p6_screenshots/01_accueil.jpg",
+      "results/p6_screenshots/02_mobile.jpg",
+      "results/p6_screenshots/03_reponse.jpg",
+      "results/p6_screenshots/04_source.jpg"
+    ]
+  },
+  "screenshots": [
+    {
+      "path": "results/p6_screenshots/01_accueil.jpg",
+      "format": "JPEG",
+      "width": 768,
+      "height": 625,
+      "bytes": 48844,
+      "sha256": "17bcbc1b8ecd864b53ba5201ac5ffd4545f2188f1945ec170a232e2676173b00"
+    },
+    {
+      "path": "results/p6_screenshots/02_mobile.jpg",
+      "format": "JPEG",
+      "width": 390,
+      "height": 844,
+      "bytes": 49957,
+      "sha256": "abaa453efdfc3988f2c81aec36a141ba6b6b8a55ccdc9b5657fc24b41d3266d0"
+    },
+    {
+      "path": "results/p6_screenshots/03_reponse.jpg",
+      "format": "JPEG",
+      "width": 768,
+      "height": 625,
+      "bytes": 54245,
+      "sha256": "d4d81dbbdda96938c1e43219e21d356dfb9bca6b9d03dbee3e90d6ae1890396d"
+    },
+    {
+      "path": "results/p6_screenshots/04_source.jpg",
+      "format": "JPEG",
+      "width": 768,
+      "height": 625,
+      "bytes": 31985,
+      "sha256": "f8d3f3ede3092eb73bfb10f4f0c8b165ec73d15d5ad1a71daf4ae0625af50bef"
+    }
+  ],
+  "performance": {
+    "QA_seconds": {
+      "classic_text": 40.535,
+      "agentic_text": 31.884,
+      "image_question": 29.248,
+      "unsupported_question": 32.025
+    },
+    "new_fixture_indexing_seconds": 13.134,
+    "resource_samples_by_case": {
+      "classic_text": {
+        "wall_seconds": 11.246,
+        "sample_count": 7,
+        "sampling_interval_seconds": 2,
+        "sampled_peak_gpu_memory_mib": 4554,
+        "sampled_peak_gpu_utilization_percent": 100,
+        "minimum_available_ram_bytes": 5229072384,
+        "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+      },
+      "agentic_text": {
+        "wall_seconds": 31.555,
+        "sample_count": 17,
+        "sampling_interval_seconds": 2,
+        "sampled_peak_gpu_memory_mib": 4442,
+        "sampled_peak_gpu_utilization_percent": 88,
+        "minimum_available_ram_bytes": 5531865088,
+        "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+      },
+      "image_question": {
+        "wall_seconds": 28.882,
+        "sample_count": 15,
+        "sampling_interval_seconds": 2,
+        "sampled_peak_gpu_memory_mib": 4552,
+        "sampled_peak_gpu_utilization_percent": 100,
+        "minimum_available_ram_bytes": 4917477376,
+        "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+      },
+      "unsupported_question": {
+        "wall_seconds": 31.682,
+        "sample_count": 17,
+        "sampling_interval_seconds": 2,
+        "sampled_peak_gpu_memory_mib": 4442,
+        "sampled_peak_gpu_utilization_percent": 80,
+        "minimum_available_ram_bytes": 5485297664,
+        "measurement_limit": "sampled values; not a guaranteed instantaneous peak"
+      }
+    },
+    "largest_observed_GPU_memory_MiB": 4554,
+    "current_resource_snapshot": {
+      "elapsed_time": 18158.421,
+      "gpu_memory_used_mib": 147,
+      "gpu_utilization_percent": 0,
+      "ram_total_bytes": 16943685632,
+      "ram_available_bytes": 6265344000
+    },
+    "Ollama_models_loaded_after_work": [],
+    "measurement_limit": "Total GPU sampled every two seconds during monitored requests, not an instantaneous peak or app-only allocation; browser times not benchmarks."
+  },
+  "data_integrity": {
+    "P5_baseline": {
+      "counts": {
+        "documents": 1,
+        "elements": 29,
+        "models": 3,
+        "descriptions": 5,
+        "description_sources": 5,
+        "text_vectors": 29,
+        "visual_vectors": 5
+      },
+      "table_content_sha256": {
+        "documents": "94bfefee59cc95a11fff9655bb037f0526eebddc18e1d4ef08de3d1c1a4e1e9f",
+        "elements": "1d5282b49d97134b3563c082c196dd94d06e928ef31520d6de8e1818af6219a2",
+        "models": "2ef5408208fa70f9f78c50e6e10dd7816148aa00af4fab95f92a4b8875c6ef2e",
+        "descriptions": "23eda60d6611fd13ed99d85c86b4ad4260d5c6334523277264e97bae7f975fad",
+        "description_sources": "d964bc021fdecf305343553903fdb963d8ddad6073b91f46a6ecf811ec8bf0c1",
+        "text_vectors": "ad0587193beee3004c3f9a3d5fbaf049640a37b587b80e3fe820b9d5fbdcccef",
+        "visual_vectors": "9701cef2f229136950bfc3aba34871a395b6bf025597803185cc429165188020"
+      },
+      "versions": {
+        "pg": "PostgreSQL 16.16 (Debian 16.16-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+        "vector": "0.8.7"
+      }
+    },
+    "after_P6": {
+      "counts": {
+        "documents": 1,
+        "elements": 29,
+        "models": 3,
+        "descriptions": 5,
+        "description_sources": 5,
+        "text_vectors": 29,
+        "visual_vectors": 5
+      },
+      "table_content_sha256": {
+        "documents": "94bfefee59cc95a11fff9655bb037f0526eebddc18e1d4ef08de3d1c1a4e1e9f",
+        "elements": "1d5282b49d97134b3563c082c196dd94d06e928ef31520d6de8e1818af6219a2",
+        "models": "2ef5408208fa70f9f78c50e6e10dd7816148aa00af4fab95f92a4b8875c6ef2e",
+        "descriptions": "23eda60d6611fd13ed99d85c86b4ad4260d5c6334523277264e97bae7f975fad",
+        "description_sources": "d964bc021fdecf305343553903fdb963d8ddad6073b91f46a6ecf811ec8bf0c1",
+        "text_vectors": "ad0587193beee3004c3f9a3d5fbaf049640a37b587b80e3fe820b9d5fbdcccef",
+        "visual_vectors": "9701cef2f229136950bfc3aba34871a395b6bf025597803185cc429165188020"
+      },
+      "versions": {
+        "pg": "PostgreSQL 16.16 (Debian 16.16-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+        "vector": "0.8.7"
+      }
+    },
+    "all_seven_existing_tables_unchanged": true,
+    "source_PDF_sha256": "3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+    "P2_asset_integrity_verified": true,
+    "protected_backend_tests_reports_and_model_registry_unchanged_from_pre_P6_index": true,
+    "new_fixture_rows_deleted": true,
+    "private_fixture_rolled_back": true,
+    "local_fixture_caches_retained_for_recovery": true
+  },
+  "known_limitations": [
+    "Single-user localhost prototype, trusted demonstration group is not production authentication.",
+    "Three partially extracted tables; source IDs are structural validity, not proof of semantic accuracy.",
+    "Actual unsupported pump question has wrong answered status; no pressure value or action invented, proposed_action remains null.",
+    "Encoded/visual injections may evade scanner; fixed scope, schemas and absent action tools remain independent controls.",
+    "P4/P5 semantic errors and imperfect tool routing, including Figure 1, remain.",
+    "Timeout is cooperative; no verified hard cancellation of GPU kernels.",
+    "Lock is process-local; avoid concurrent CLI inference or another app process.",
+    "History is session-local visual history, not model memory; unvalidated interrupted calculations may need replay.",
+    "Some native Streamlit uploader labels remain English; original crops are displayed as resized previews."
+  ],
+  "git_hygiene": {
+    "remote_configured": false,
+    "push_performed": false,
+    "screenshots_uploads_models_secrets_and_detailed_logs_excluded": true,
+    "actual_local_credentials_absent_from_candidate_files_and_report": true,
+    "staged_diff_whitespace_check_exit_code": 0,
+    "forbidden_data_paths_absent_from_index": true,
+    "no_remote_verified": true
+  },
+  "resumption": {
+    "progress_file": "results/p6_progress.json",
+    "updates_after_each_completed_subtask": true,
+    "preserve_completed_artifacts": true,
+    "report_compiler_performs_no_inference": true,
+    "final_progress_status": "complete",
+    "remaining_subtasks": []
+  },
+  "next_work": "P7 not started; semantic/security residuals recorded for future evaluation.",
+  "_public_report_sanitization": {
+    "method": "Documentary fields omitted for source publication; full byte-identical original retained privately.",
+    "marker": "Extrait documentaire conservé localement ; non redistribué.",
+    "removed_field_count": 1,
+    "original_report_sha256": "f841439320649ff018967d803e45b9ce7bc0c629eae5acbefd88ecfb34b60cef",
+    "historical_non_documentary_values_unchanged": true,
+    "note": "Public report is not a replacement for primary evidence during offline citation revalidation."
+  }
+}

@@ -1,0 +1,792 @@
+{
+  "milestone": "P2",
+  "generated_at_utc": "2026-11-26T21:37:17.443432+00:00",
+  "scope": "local_pdf_extraction_only",
+  "unresolved_issues": [
+    {
+      "label": "Table 1",
+      "page_number": 6,
+      "issue": "Structured extraction remains partial; see preserved geometry, spans and crops."
+    },
+    {
+      "label": "Table 2",
+      "page_number": 8,
+      "issue": "Structured extraction remains partial; see preserved geometry, spans and crops."
+    },
+    {
+      "label": "Table 3",
+      "page_number": 9,
+      "issue": "Structured extraction remains partial; see preserved geometry, spans and crops."
+    }
+  ],
+  "python_version": "3.11.9",
+  "dependencies": {
+    "Deprecated": "1.3.1",
+    "Jinja2": "3.1.6",
+    "MarkupSafe": "3.0.4",
+    "PyMuPDF": "1.27.2.3",
+    "PyYAML": "6.0.4",
+    "Pygments": "2.21.0",
+    "SQLAlchemy": "2.1.9",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aiosignal": "1.4.0",
+    "aiosqlite": "0.22.1",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "banks": "2.5.1",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.3",
+    "colorama": "0.4.6",
+    "dataclasses-json": "0.6.7",
+    "defusedxml": "0.7.1",
+    "dirtyjson": "1.0.8",
+    "filetype": "1.2.0",
+    "frozenlist": "1.8.0",
+    "fsspec": "2026.9.0",
+    "greenlet": "3.5.6",
+    "griffe": "2.4.1",
+    "griffecli": "2.4.1",
+    "griffelib": "2.4.1",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.29.0",
+    "idna": "3.20",
+    "iniconfig": "2.3.1",
+    "joblib": "1.6.0",
+    "llama-index-core": "0.14.26",
+    "llama-index-instrumentation": "0.6.0",
+    "llama-index-workflows": "2.26.1",
+    "maintidoc": "0.1.0",
+    "marshmallow": "3.26.2",
+    "multidict": "7.2.1",
+    "mypy_extensions": "1.2.0",
+    "nest-asyncio": "1.6.0",
+    "networkx": "3.6.1",
+    "nltk": "3.10.4",
+    "numpy": "2.4.6",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "24.0",
+    "platformdirs": "4.14.8",
+    "pluggy": "1.7.0",
+    "propcache": "0.5.4",
+    "psycopg": "3.3.9",
+    "psycopg-binary": "3.3.9",
+    "pydantic": "2.14.4",
+    "pydantic_core": "2.50.5",
+    "pytest": "9.2.0",
+    "python-dotenv": "1.2.4",
+    "regex": "2026.11.25",
+    "requests": "2.34.2",
+    "setuptools": "84.2.1",
+    "tenacity": "9.2.1",
+    "tiktoken": "0.14.0",
+    "tinytag": "2.3.2",
+    "tqdm": "4.70.1",
+    "typing-inspect": "0.9.0",
+    "typing-inspection": "0.4.5",
+    "typing_extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "wrapt": "2.5.2",
+    "yarl": "1.25.1"
+  },
+  "pip_check": {
+    "return_code": 0,
+    "passed": true
+  },
+  "document": {
+    "source_filename": "attention is all you need.pdf",
+    "document_id": "doc_3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+    "sha256": "3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+    "document_version": "3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+    "document_kind": "scientific_article",
+    "equipment_family": null,
+    "authorized_access_groups": [
+      "academic-demo"
+    ],
+    "page_count": 11,
+    "text_character_count": 36309
+  },
+  "processed_directory": "data/processed/3c5f5a2cb399bc8f/9fe2f40ff2d3f7b8",
+  "counts": {
+    "text_chunk_count": 21,
+    "embedded_image_count": 3,
+    "unique_embedded_asset_count": 3,
+    "logical_figure_count": 2,
+    "table_count": 3
+  },
+  "tables": [
+    {
+      "label": "Table 1",
+      "page_number": 6,
+      "extraction_status": "partial",
+      "extraction_method": "caption_and_horizontal_rules+header_geometry",
+      "column_count": 4,
+      "physical_row_count": 4,
+      "data_row_count": 4,
+      "spanning_or_ambiguous_cells": 0,
+      "asset_path": "tables/ffef6a68057b3b813f346e92b237c2e1.json",
+      "crop_path": "tables/ffef6a68057b3b813f346e92b237c2e1.png",
+      "limitations": [
+        "Colonnes inférées : revue sémantique nécessaire ; aucun blanc rempli.",
+        "Indices/exposants non convertis en LaTeX ; texte et spans PDF conservés."
+      ],
+      "detection_attempts": [
+        {
+          "method": "lines_page",
+          "candidates": [],
+          "status": "ok"
+        },
+        {
+          "method": "lines_strict_page",
+          "candidates": [],
+          "status": "ok"
+        },
+        {
+          "method": "text_page",
+          "candidates": [
+            {
+              "bbox": [
+                106.83399963378906,
+                71.2754135131836,
+                505.6539001464844,
+                752.2950439453125
+              ],
+              "rows": 67,
+              "columns": 7
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "method": "lines_region",
+          "status": "ok",
+          "candidates": []
+        },
+        {
+          "method": "text_region",
+          "status": "ok",
+          "candidates": [
+            {
+              "bbox": [
+                124.5469970703125,
+                116.51148986816406,
+                456.99151611328125,
+                183.69412231445312
+              ],
+              "rows": 7,
+              "columns": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Table 2",
+      "page_number": 8,
+      "extraction_status": "partial",
+      "extraction_method": "caption_and_horizontal_rules+header_geometry",
+      "column_count": 5,
+      "physical_row_count": 10,
+      "data_row_count": 10,
+      "spanning_or_ambiguous_cells": 2,
+      "asset_path": "tables/9e0bed82de729b6d84a9aed1f1ba9214.json",
+      "crop_path": "tables/9e0bed82de729b6d84a9aed1f1ba9214.png",
+      "limitations": [
+        "Colonnes inférées : revue sémantique nécessaire ; aucun blanc rempli.",
+        "Indices/exposants non convertis en LaTeX ; texte et spans PDF conservés."
+      ],
+      "detection_attempts": [
+        {
+          "method": "lines_page",
+          "candidates": [],
+          "status": "ok"
+        },
+        {
+          "method": "lines_strict_page",
+          "candidates": [],
+          "status": "ok"
+        },
+        {
+          "method": "text_page",
+          "candidates": [
+            {
+              "bbox": [
+                107.64099884033203,
+                71.19947814941406,
+                505.2453308105469,
+                722.1663818359375
+              ],
+              "rows": 61,
+              "columns": 7
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "method": "lines_region",
+          "status": "ok",
+          "candidates": []
+        },
+        {
+          "method": "text_region",
+          "status": "ok",
+          "candidates": [
+            {
+              "bbox": [
+                136.67098999023438,
+                97.78645324707031,
+                475.3241882324219,
+                240.1017303466797
+              ],
+              "rows": 13,
+              "columns": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Table 3",
+      "page_number": 9,
+      "extraction_status": "partial",
+      "extraction_method": "caption_and_horizontal_rules+header_geometry",
+      "column_count": 13,
+      "physical_row_count": 23,
+      "data_row_count": 20,
+      "spanning_or_ambiguous_cells": 1,
+      "asset_path": "tables/741fcfc87d7b1057b1f6c7b8ea636c8c.json",
+      "crop_path": "tables/741fcfc87d7b1057b1f6c7b8ea636c8c.png",
+      "limitations": [
+        "Colonnes inférées : revue sémantique nécessaire ; aucun blanc rempli.",
+        "Indices/exposants non convertis en LaTeX ; texte et spans PDF conservés."
+      ],
+      "detection_attempts": [
+        {
+          "method": "lines_page",
+          "candidates": [
+            {
+              "bbox": [
+                108.0,
+                129.87200927734375,
+                508.73699951171875,
+                384.1730041503906
+              ],
+              "rows": 8,
+              "columns": 3
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "method": "lines_strict_page",
+          "candidates": [
+            {
+              "bbox": [
+                108.0,
+                129.87200927734375,
+                508.73699951171875,
+                384.1730041503906
+              ],
+              "rows": 8,
+              "columns": 3
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "method": "text_page",
+          "candidates": [
+            {
+              "bbox": [
+                107.53199768066406,
+                71.26016235351562,
+                505.0701599121094,
+                722.4070434570312
+              ],
+              "rows": 65,
+              "columns": 8
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "method": "lines_region",
+          "status": "ok",
+          "candidates": []
+        },
+        {
+          "method": "text_region",
+          "status": "ok",
+          "candidates": [
+            {
+              "bbox": [
+                116.46800231933594,
+                131.4824981689453,
+                502.7594299316406,
+                383.1080627441406
+              ],
+              "rows": 30,
+              "columns": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata_validation": {
+    "checked_elements": 40,
+    "required_fields_and_values_valid": true,
+    "all_pages_nonempty": true,
+    "chunk_source_offsets_valid": true,
+    "unique_element_ids": true
+  },
+  "tokenizer": {
+    "name": "local_unicode_lexical_v1",
+    "pattern": "\\w+|[^\\w\\s]",
+    "token_definition": "Unicode word run or one non-whitespace punctuation character",
+    "sentence_boundaries": "whitespace following . ! ?; no abbreviation model",
+    "metadata_consumes_chunk_budget": false,
+    "overlap_behavior": "SentenceSplitter packs whole segments; actual overlap may be below 64",
+    "model_tokenizer": false,
+    "downloads": false,
+    "chunk_size": 512,
+    "chunk_overlap": 64,
+    "actual_chunk_tokens_min": 70,
+    "actual_chunk_tokens_max": 509,
+    "actual_chunk_tokens_median": 365,
+    "actual_adjacent_overlap_tokens": [
+      0,
+      41,
+      0,
+      0,
+      0,
+      40,
+      0,
+      2,
+      59,
+      59
+    ],
+    "all_chunks_within_budget": true
+  },
+  "reference_validation": {
+    "fingerprint_matches": true,
+    "page_count_matches": true,
+    "facts": [
+      {
+        "name": "encoder_layers",
+        "expected": 6,
+        "passed": true,
+        "evidence": {
+          "value": "6",
+          "page_number": 2,
+          "element_id": "9dcbe44e326e7fb68f896526d0f077f6",
+          "source_excerpt": "Extrait documentaire conservé localement ; non redistribué."
+        }
+      },
+      {
+        "name": "base_model_dimension",
+        "expected": 512,
+        "passed": true,
+        "evidence": {
+          "value": "512",
+          "page_number": 3,
+          "element_id": "6481fdcd78a7d4d92e5cc3525cdb7ac1",
+          "source_excerpt": "dmodel = 512"
+        }
+      },
+      {
+        "name": "transformer_big_en_de_bleu",
+        "expected": 28.4,
+        "passed": true,
+        "evidence": {
+          "value": "28.4",
+          "page_number": 8,
+          "element_id": "9e0bed82de729b6d84a9aed1f1ba9214",
+          "row_label": "Transformer (big)",
+          "column_index": 1,
+          "column_header": "BLEU EN-DE"
+        }
+      },
+      {
+        "name": "base_attention_heads",
+        "expected": 8,
+        "passed": true,
+        "evidence": {
+          "value": "8",
+          "page_number": 9,
+          "element_id": "741fcfc87d7b1057b1f6c7b8ea636c8c",
+          "row_label": "base",
+          "column_index": 4,
+          "column_header": "h"
+        }
+      }
+    ],
+    "locations": [
+      {
+        "label": "Figure 1",
+        "role": "logical_figure",
+        "page": 3,
+        "observed_pages": [
+          3
+        ],
+        "passed": true
+      },
+      {
+        "label": "Figure 2",
+        "role": "logical_figure",
+        "page": 4,
+        "observed_pages": [
+          4
+        ],
+        "passed": true
+      },
+      {
+        "label": "Table 1",
+        "role": "table",
+        "page": 6,
+        "observed_pages": [
+          6
+        ],
+        "passed": true
+      },
+      {
+        "label": "Table 2",
+        "role": "table",
+        "page": 8,
+        "observed_pages": [
+          8
+        ],
+        "passed": true
+      },
+      {
+        "label": "Table 3",
+        "role": "table",
+        "page": 9,
+        "observed_pages": [
+          9
+        ],
+        "passed": true
+      }
+    ],
+    "all_passed": true
+  },
+  "repeatability": {
+    "same_element_ids": true,
+    "same_asset_hashes": true,
+    "first_ingestion_seconds": 6.527048,
+    "second_ingestion_seconds": 6.641535
+  },
+  "file_integrity": {
+    "checked_files": 51,
+    "passed": true,
+    "failures": [],
+    "decoded_image_files": 14
+  },
+  "extraction_errors": [],
+  "known_limitations": [
+    "Figures logiques repérées par légendes et géométrie, sans reconnaissance visuelle.",
+    "Tableaux sans bordures/légendes et mises en page complexes non garantis.",
+    "Tableaux géométriques conservés en statut partial, même lorsque les valeurs de référence sont présentes.",
+    "Ordre de lecture et indices/exposants dépendants du PDF ; texte et spans d'origine conservés.",
+    "Groupes d'accès = métadonnées de démonstration ; aucun contrôle d'autorisation applicatif en P2."
+  ],
+  "tests": {
+    "p1_unit": {
+      "total": 13,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 13,
+      "duration_seconds": 0.093,
+      "cases": [
+        {
+          "name": "test_defaults_and_secret_redaction",
+          "status": "passed"
+        },
+        {
+          "name": "test_env_file_and_process_precedence_without_mutation",
+          "status": "passed"
+        },
+        {
+          "name": "test_missing_or_placeholder_password[]",
+          "status": "passed"
+        },
+        {
+          "name": "test_missing_or_placeholder_password[change_me]",
+          "status": "passed"
+        },
+        {
+          "name": "test_missing_or_placeholder_password[password]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_or_unsafe_port[abc]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_or_unsafe_port[0]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_or_unsafe_port[5432]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_or_unsafe_port[65536]",
+          "status": "passed"
+        },
+        {
+          "name": "test_rejects_other_database_targets[HOST-example.org]",
+          "status": "passed"
+        },
+        {
+          "name": "test_rejects_other_database_targets[NAME-postgres]",
+          "status": "passed"
+        },
+        {
+          "name": "test_rejects_other_database_targets[USER-postgres]",
+          "status": "passed"
+        },
+        {
+          "name": "test_no_dotenv_variable_expansion",
+          "status": "passed"
+        }
+      ],
+      "return_code": 0
+    },
+    "p1_integration": {
+      "total": 2,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 2,
+      "duration_seconds": 0.241,
+      "cases": [
+        {
+          "name": "test_database_connection_and_identity",
+          "status": "passed"
+        },
+        {
+          "name": "test_pgvector_similarity_and_temporary_cleanup",
+          "status": "passed"
+        }
+      ],
+      "return_code": 0
+    },
+    "p2_unit": {
+      "total": 17,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 17,
+      "duration_seconds": 4.764,
+      "cases": [
+        {
+          "name": "test_missing_pdf",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_pdf[bad.pdf-not a PDF]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_pdf[bad.txt-hello]",
+          "status": "passed"
+        },
+        {
+          "name": "test_encrypted_pdf_rejected",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_options[0-0-groups0]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_options[64-64-groups1]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_options[64--1-groups2]",
+          "status": "passed"
+        },
+        {
+          "name": "test_invalid_options[64-8-groups3]",
+          "status": "passed"
+        },
+        {
+          "name": "test_reader_interface_and_page_text",
+          "status": "passed"
+        },
+        {
+          "name": "test_chunks_metadata_offsets_and_budget",
+          "status": "passed"
+        },
+        {
+          "name": "test_embedded_image_and_raster_and_vector_figures",
+          "status": "passed"
+        },
+        {
+          "name": "test_structured_table_and_assets",
+          "status": "passed"
+        },
+        {
+          "name": "test_repeated_ingestion_stable",
+          "status": "passed"
+        },
+        {
+          "name": "test_different_options_isolate_outputs",
+          "status": "passed"
+        },
+        {
+          "name": "test_integrity_detects_tampering",
+          "status": "passed"
+        },
+        {
+          "name": "test_writer_rejects_traversal",
+          "status": "passed"
+        },
+        {
+          "name": "test_empty_digital_page_recorded_without_ocr",
+          "status": "passed"
+        }
+      ],
+      "return_code": 0
+    },
+    "p2_document_integration": {
+      "total": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 4,
+      "duration_seconds": 15.23,
+      "cases": [
+        {
+          "name": "test_reference_facts_and_locations",
+          "status": "passed"
+        },
+        {
+          "name": "test_all_pages_and_source_accuracy",
+          "status": "passed"
+        },
+        {
+          "name": "test_image_figure_counts_and_table_partiality",
+          "status": "passed"
+        },
+        {
+          "name": "test_real_document_repeatability_and_integrity",
+          "status": "passed"
+        }
+      ],
+      "return_code": 0
+    }
+  },
+  "p1_preservation": {
+    "database_before": {
+      "persistent_tables": [],
+      "pgvector_version": "0.8.7"
+    },
+    "database_after": {
+      "persistent_tables": [],
+      "pgvector_version": "0.8.7"
+    },
+    "persistent_schema_unchanged": true,
+    "container_health": "healthy",
+    "note": "Seuls les tests P1 existants utilisent leur fixture vectorielle temporaire ; aucune table applicative ni indexation."
+  },
+  "excluded_libraries_present": [],
+  "development_initial_test_run": {
+    "total": 17,
+    "failed": 1,
+    "errors": 7,
+    "skipped": 0,
+    "passed": 9,
+    "duration_seconds": 3.025,
+    "cases": [
+      {
+        "name": "test_missing_pdf",
+        "status": "passed"
+      },
+      {
+        "name": "test_invalid_pdf[bad.pdf-not a PDF]",
+        "status": "passed"
+      },
+      {
+        "name": "test_invalid_pdf[bad.txt-hello]",
+        "status": "passed"
+      },
+      {
+        "name": "test_encrypted_pdf_rejected",
+        "status": "passed"
+      },
+      {
+        "name": "test_invalid_options[0-0-groups0]",
+        "status": "passed"
+      },
+      {
+        "name": "test_invalid_options[64-64-groups1]",
+        "status": "passed"
+      },
+      {
+        "name": "test_invalid_options[64--1-groups2]",
+        "status": "passed"
+      },
+      {
+        "name": "test_invalid_options[64-8-groups3]",
+        "status": "passed"
+      },
+      {
+        "name": "test_reader_interface_and_page_text",
+        "status": "error"
+      },
+      {
+        "name": "test_chunks_metadata_offsets_and_budget",
+        "status": "error"
+      },
+      {
+        "name": "test_embedded_image_and_raster_and_vector_figures",
+        "status": "error"
+      },
+      {
+        "name": "test_structured_table_and_assets",
+        "status": "error"
+      },
+      {
+        "name": "test_repeated_ingestion_stable",
+        "status": "error"
+      },
+      {
+        "name": "test_different_options_isolate_outputs",
+        "status": "error"
+      },
+      {
+        "name": "test_integrity_detects_tampering",
+        "status": "error"
+      },
+      {
+        "name": "test_writer_rejects_traversal",
+        "status": "passed"
+      },
+      {
+        "name": "test_empty_digital_page_recorded_without_ocr",
+        "status": "failed"
+      }
+    ]
+  },
+  "checks_passed": true,
+  "status": "passed_with_limitations",
+  "total_verification_seconds": 38.251814,
+  "_public_report_sanitization": {
+    "method": "Documentary fields omitted for source publication; full byte-identical original retained privately.",
+    "marker": "Extrait documentaire conservé localement ; non redistribué.",
+    "removed_field_count": 1,
+    "original_report_sha256": "e1eac194a43d2eee62af4eeb397f207c69508b3c6dab62bcd6a738b37a1eb5ef",
+    "historical_non_documentary_values_unchanged": true,
+    "note": "Public report is not a replacement for primary evidence during offline citation revalidation."
+  }
+}

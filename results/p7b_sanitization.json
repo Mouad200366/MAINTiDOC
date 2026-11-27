@@ -1,0 +1,3483 @@
+{
+  "private_archive": "results/private/p7b_pre_sanitization",
+  "archive_manifest_sha256": "4de22aa71b9854e33aaa4bc2249636345e3d938c7300df6b5ad7f847acbb094d",
+  "archive_files_verified": 150,
+  "reviewed_reports": [
+    "results/final_polish_progress.json",
+    "results/final_polish_verification.json",
+    "results/p1_verification.json",
+    "results/p2_verification.json",
+    "results/p3_verification.json",
+    "results/p4_verification.json",
+    "results/p5_progress.json",
+    "results/p5_verification.json",
+    "results/p6_progress.json",
+    "results/p6_verification.json",
+    "results/p7_progress.json",
+    "results/p7_verification.json"
+  ],
+  "sanitized_files": [
+    {
+      "file": "results/p2_verification.json",
+      "removed_fields": 1,
+      "original_sha256": "e1eac194a43d2eee62af4eeb397f207c69508b3c6dab62bcd6a738b37a1eb5ef",
+      "public_sha256": "2e32991f055dd013e4690dceed6e7762472483f496c44c894812a27e23f96c2c",
+      "unchanged_scalar_leaves_outside_removed_documentary_fields": 465,
+      "removed_field_details": [
+        {
+          "pointer": "/reference_validation/facts/0/evidence/source_excerpt",
+          "reason": "Verbatim sequence from third-party PDF, including reproduced generated claims",
+          "original_value_sha256": "c84bbba9771d3b82be2c579dfe7c1bc44d2aad10f87c6af6744cfe1813c6c969"
+        }
+      ]
+    },
+    {
+      "file": "results/p3_verification.json",
+      "removed_fields": 185,
+      "original_sha256": "96926775022950690e6d74eaac07d375a06bee7002d8e33701a43463aeff1f21",
+      "public_sha256": "bbac2b538c740731e04c111b4f31f8425baa435a80b806208bf0e98dcd23d974",
+      "unchanged_scalar_leaves_outside_removed_documentary_fields": 4287,
+      "removed_field_details": [
+        {
+          "pointer": "/indexing/first_completed_run/description_samples/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/indexing/first_completed_run/description_samples/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/indexing/first_completed_run/description_samples/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/indexing/first_completed_run/description_samples/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/indexing/first_completed_run/description_samples/4/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/indexing/second_run/description_samples/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/indexing/second_run/description_samples/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/indexing/second_run/description_samples/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/indexing/second_run/description_samples/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/indexing/second_run/description_samples/4/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "42177049acf9d80f5b21fb94a9728a2fcc79ab7a92501845e028c7d7b9e00cbc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b0caf20b94ea3c35d6e45205d4c6b9ad6d62974e6c54bd8f4e6e4f78842dff8d"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "c7790e217a776c8f33391e1a99684545095cff3ea5e1106a97ae5e578969a331"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/0/rankings/visual/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "8eded227a234fec35aa6e14c5984fd6cf4dc7be4519c8bf9f77a31e7b226abaa"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a059b5f42c3c350ff3c9dfa2c77aa8c59d0deb63dcc3d8991675bbd1df30e8bd"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/1/rankings/visual/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "42177049acf9d80f5b21fb94a9728a2fcc79ab7a92501845e028c7d7b9e00cbc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b0caf20b94ea3c35d6e45205d4c6b9ad6d62974e6c54bd8f4e6e4f78842dff8d"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/2/rankings/visual/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "62770dddb84a82ae096fd971fa90a6bca067e1a2c93925bca76e0fdd16230cd0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "6539932b551a39a9f2d630fcbfed8583aeda6e6ed17d7b6f62cac3c6e2078302"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "1c8f537ddba025cddf170440e23ad3883bc732fb1b66689aa745e7415b1beacd"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "da557df2fa3d578df4504ad873a51e1e92c99c875af4d2c3016260dd9946109f"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/3/rankings/visual/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "290795541675782dc3f46db41bf34938c1c6a8f8ee49d353614583e6f28be017"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "8eded227a234fec35aa6e14c5984fd6cf4dc7be4519c8bf9f77a31e7b226abaa"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/4/rankings/visual/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "62770dddb84a82ae096fd971fa90a6bca067e1a2c93925bca76e0fdd16230cd0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "65c00e269d239b4ce67dc1142ab986643ca475c40f5fd6e260d604fa7b996c08"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "6539932b551a39a9f2d630fcbfed8583aeda6e6ed17d7b6f62cac3c6e2078302"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/queries/5/rankings/visual/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/retrieval_evaluation/image_to_image/rankings/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/description_samples/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/description_samples/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/description_samples/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/description_samples/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/description_samples/4/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        }
+      ]
+    },
+    {
+      "file": "results/p4_verification.json",
+      "removed_fields": 492,
+      "original_sha256": "2603aab024d87058247eb440efec7824dd754cbc00e27dff298117aeaaca0edb",
+      "public_sha256": "a9ff80a7922cd5cd267aa0de06c9094aa8e2cc2bf3751edf3d82334c4ff5c699",
+      "unchanged_scalar_leaves_outside_removed_documentary_fields": 12262,
+      "removed_field_details": [
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "42177049acf9d80f5b21fb94a9728a2fcc79ab7a92501845e028c7d7b9e00cbc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b0caf20b94ea3c35d6e45205d4c6b9ad6d62974e6c54bd8f4e6e4f78842dff8d"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "c7790e217a776c8f33391e1a99684545095cff3ea5e1106a97ae5e578969a331"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "326a02577285dc5b75f2e9db3314cc760238aa457cccc2c48a073e341aada41c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fcde909e10b0e74e9ec72ab2e6d356d3b5b2860a298f35fe05ffb0aba21c81c6"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/1/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "ffd0abd0cc29c3514e4aefa15963a3412552d4116696e743d83f6aefd7c7491e"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fb87411489ef469cef3b83aed678d25f9c93f15b8a2e1d37ab14189c8e904363"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/2/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "e63746700be4dba4feea8d5dcc46aaf5f33339876c603a01f73fa42f5f732024"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/0/result/diagnostics/context/evidence/4/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "2c4fe6e524d7f9751062ae97daf3a7bba9f40c88bfa9040721f41e3581e7e505"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "8eded227a234fec35aa6e14c5984fd6cf4dc7be4519c8bf9f77a31e7b226abaa"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a059b5f42c3c350ff3c9dfa2c77aa8c59d0deb63dcc3d8991675bbd1df30e8bd"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "c045d2a4fe020da9e3b6fc2e21c0e55d11e2ce716dd1886214f4e0e51915b7ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fb87411489ef469cef3b83aed678d25f9c93f15b8a2e1d37ab14189c8e904363"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/1/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "e63746700be4dba4feea8d5dcc46aaf5f33339876c603a01f73fa42f5f732024"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fcde909e10b0e74e9ec72ab2e6d356d3b5b2860a298f35fe05ffb0aba21c81c6"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/2/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "ffd0abd0cc29c3514e4aefa15963a3412552d4116696e743d83f6aefd7c7491e"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/1/result/diagnostics/context/evidence/4/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "2c4fe6e524d7f9751062ae97daf3a7bba9f40c88bfa9040721f41e3581e7e505"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "62770dddb84a82ae096fd971fa90a6bca067e1a2c93925bca76e0fdd16230cd0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "65c00e269d239b4ce67dc1142ab986643ca475c40f5fd6e260d604fa7b996c08"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "6539932b551a39a9f2d630fcbfed8583aeda6e6ed17d7b6f62cac3c6e2078302"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "0212a096e778a725737b91806d352c7ec0e20197e82063200635206f91c09e8c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fcde909e10b0e74e9ec72ab2e6d356d3b5b2860a298f35fe05ffb0aba21c81c6"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/1/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "0d6b131dd3594bc5fccd888e106dabb89fbbc3861e771987e0e3629fe0c3485a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/3/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fb87411489ef469cef3b83aed678d25f9c93f15b8a2e1d37ab14189c8e904363"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/3/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "9ee1967b294b8729fe9d87d08047b51bc4e5c025b36a2c4bd23525388065c627"
+        },
+        {
+          "pointer": "/evaluation/scenarios/2/result/diagnostics/context/evidence/4/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "2c4fe6e524d7f9751062ae97daf3a7bba9f40c88bfa9040721f41e3581e7e505"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "290795541675782dc3f46db41bf34938c1c6a8f8ee49d353614583e6f28be017"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "8eded227a234fec35aa6e14c5984fd6cf4dc7be4519c8bf9f77a31e7b226abaa"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "35b0bcab17c32a95cbf4f3777f556e2a999ec1342317b7c0704972bc0915d101"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/context/evidence/0/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "019289cf63a44bdd4495d69d79b579700e739b89b3e8e1e3f68153c7fc8ed982"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/context/evidence/0/available_structured_rows/spanning_cells",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "813c761dd41f34566ba956f1308e3fb5d5a23eed9d5ae5be2bdaafd578433bd4"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e321508bd56272dde0ca2e54ff93332f23d8c9e6a7ab1d6c8fae7529635fb357"
+        },
+        {
+          "pointer": "/evaluation/scenarios/3/result/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f1cd0c05bf14819ad398bb0b41b6d65432bda24fc74d01a64028148b74bf453b"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "62728809133bbb07e12c38349ff4529d7f485d13a08896271452e706e2a005fd"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a059b5f42c3c350ff3c9dfa2c77aa8c59d0deb63dcc3d8991675bbd1df30e8bd"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "62770dddb84a82ae096fd971fa90a6bca067e1a2c93925bca76e0fdd16230cd0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fcde909e10b0e74e9ec72ab2e6d356d3b5b2860a298f35fe05ffb0aba21c81c6"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/context/evidence/0/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "0d6b131dd3594bc5fccd888e106dabb89fbbc3861e771987e0e3629fe0c3485a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "4a5d54d9172a60a450a172902b5c5bf08118296d1cd10ac5e0d00c704e493513"
+        },
+        {
+          "pointer": "/evaluation/scenarios/4/result/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "20a12a5580594f84b5df07bc60f20bd33819da8a97b59cf6e97033df7e44d9dc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/5/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a63c5f149d8a8d119a681b034b86d75143ebf2df70dda9bc8ae1a03184776f0e"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/6/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a63c5f149d8a8d119a681b034b86d75143ebf2df70dda9bc8ae1a03184776f0e"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/image/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/image/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/image/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/image/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/image/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/rankings/image/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "87612bee9b4a269e78bc100634bf5c517096ec52383b0a1e84144eb175cb6d2e"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/context/evidence/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "d275f66b9ef2c4292b094bbbecf77333ba2986e6690bb559bc6b7cf6b01c883a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/context/evidence/1/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "473a4e4b12f7700481136e3061e39fb137c1af3d7db1acdb386beee0277a1fe6"
+        },
+        {
+          "pointer": "/evaluation/scenarios/7/result/diagnostics/context/evidence/1/available_structured_rows/spanning_cells",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "813c761dd41f34566ba956f1308e3fb5d5a23eed9d5ae5be2bdaafd578433bd4"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/image/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/image/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/image/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/image/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/image/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/rankings/image/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "ee9764132c10ddc5e733df8e109d0835440df0b6a99e8936aa11b870f3a3a786"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/context/evidence/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/context/evidence/3/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64d685075c59d8f21137b170b53a45a617e4609297f5115a09404b2061af64ac"
+        },
+        {
+          "pointer": "/evaluation/scenarios/8/result/diagnostics/context/evidence/3/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "e6a14af09b89ad28c47e9d4e089dbd3471392aad8cfd7887a3cdda4575143075"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "93d926eef3a4d4f73550f4f65773fc64782bfbe45dcd1c21bfeecf0615e522aa"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "8eded227a234fec35aa6e14c5984fd6cf4dc7be4519c8bf9f77a31e7b226abaa"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a65df3c980c9930d5774458b6ca36fcc07e9e0c776d73000590c01706b41a276"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "2d8b15ae3c157e9afac03c77d50acb7e2e7800729930d95cff6fcff65f26f9bc"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/1/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fb87411489ef469cef3b83aed678d25f9c93f15b8a2e1d37ab14189c8e904363"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/1/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "076f36eddce4147cf1eac9c57847a88df4b2f366584bd7c820dd45db56e804e9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fcde909e10b0e74e9ec72ab2e6d356d3b5b2860a298f35fe05ffb0aba21c81c6"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/2/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "ffd0abd0cc29c3514e4aefa15963a3412552d4116696e743d83f6aefd7c7491e"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/evaluation/scenarios/9/result/diagnostics/context/evidence/4/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "7b2fb8d894060c98ff88ec72a00b217a9bfdeda3b708edfdcb065c1e35bc2e7a"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/0/text_only/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a63c5f149d8a8d119a681b034b86d75143ebf2df70dda9bc8ae1a03184776f0e"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/text_only_vs_multimodal/1/text_only/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a63c5f149d8a8d119a681b034b86d75143ebf2df70dda9bc8ae1a03184776f0e"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "290795541675782dc3f46db41bf34938c1c6a8f8ee49d353614583e6f28be017"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "8eded227a234fec35aa6e14c5984fd6cf4dc7be4519c8bf9f77a31e7b226abaa"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/context/evidence/0/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "35b0bcab17c32a95cbf4f3777f556e2a999ec1342317b7c0704972bc0915d101"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/context/evidence/0/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "019289cf63a44bdd4495d69d79b579700e739b89b3e8e1e3f68153c7fc8ed982"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/context/evidence/0/available_structured_rows/spanning_cells",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "813c761dd41f34566ba956f1308e3fb5d5a23eed9d5ae5be2bdaafd578433bd4"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e321508bd56272dde0ca2e54ff93332f23d8c9e6a7ab1d6c8fae7529635fb357"
+        },
+        {
+          "pointer": "/cli_execution/actual_result/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f1cd0c05bf14819ad398bb0b41b6d65432bda24fc74d01a64028148b74bf453b"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/3/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/3/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "84fb545eec8825a369759031ccab2de59b915c113b497493be15d6a18f0621bc"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "50776957f65c6b6eeee4baabf80f66494d68f9db3d081285e2037571801aa3c3"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/visual/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/visual/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/visual/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/visual/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/visual/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/rankings/visual/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/actual_multimodal_integration/actual_result/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9347b734cbfe19170181f118c0f4d5059e5641808999fd76a553d8e582cfe973"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "4865d85f0f911c4ee8d7f42b1e7544890ae6459231deb3903580146a73affc6e"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fb87411489ef469cef3b83aed678d25f9c93f15b8a2e1d37ab14189c8e904363"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/2/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "e63746700be4dba4feea8d5dcc46aaf5f33339876c603a01f73fa42f5f732024"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/3/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "72c05600b88a7bea0d7ccc46f9b957a1ba8749eff603e4c87347d2e16d6ac3db"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/3/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "dd1b42e498b4898b381c3a7085118b407a53d890b1f178b5cebaefb823ad1a9d"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/3/available_structured_rows/spanning_cells",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "813c761dd41f34566ba956f1308e3fb5d5a23eed9d5ae5be2bdaafd578433bd4"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/0/text_only/diagnostics/context/evidence/4/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f50ef45e5577b20c5beff3dd3ec98a17ae976dc147f139d56654c175f2d32a3a"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "64ac0ee26408ecab068a2ed591dbf439ee6213ddf2cf3679525292e96345785c"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/3/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "a308a2a6ecbc5960872caa0d70ffc5d75b8d3b3f282e4bcda90b13c7dfbf912a"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/4/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/4/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/text/4/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/0/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/0/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "e97927aa8a0ff853f611e68f91d25a3c606d98afc77553dc9155666c15b95ad3"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/0/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/1/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/1/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "f32ab40c65ad17bf8dfad720482204dc9ec493152b616b04c38ab6b766659963"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/1/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/2/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/2/excerpt",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "adcbf348261940dd3687726507f03904db6ac1a7108cb21d6936675543868373"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/rankings/table/2/source_metadata/caption",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "075beb97bd247a8823d0ff5b3a9c93373e640fac85fd3f951d5f98525de69bf0"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/0/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "5ab39cfc7efac10d6b1f8c33e580fb92eee27c676c62c6b4b5daf891825030cc"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/1/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "4865d85f0f911c4ee8d7f42b1e7544890ae6459231deb3903580146a73affc6e"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/2/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b4dcca7d68b64fdab62cf77668eed9a4ed30b6a85a0ec4e8786c035baadd69ed"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/2/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "72c05600b88a7bea0d7ccc46f9b957a1ba8749eff603e4c87347d2e16d6ac3db"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/2/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "dd1b42e498b4898b381c3a7085118b407a53d890b1f178b5cebaefb823ad1a9d"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/2/available_structured_rows/spanning_cells",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "813c761dd41f34566ba956f1308e3fb5d5a23eed9d5ae5be2bdaafd578433bd4"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/3/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "9b529b41d181fe229b40ea074952862898a56228d7e7377cbcfd468a8247c254"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/3/extracted_text",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "fb87411489ef469cef3b83aed678d25f9c93f15b8a2e1d37ab14189c8e904363"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/3/available_structured_rows/rows",
+          "reason": "Third-party table content; surrounding extraction metrics preserved",
+          "original_value_sha256": "15dd4d6c4ec0b24665e7b2b9e14b21b3c121c9207b05945c4d1e36b478b61e5a"
+        },
+        {
+          "pointer": "/development_history/first_evaluation/comparison/1/text_only/diagnostics/context/evidence/4/caption_original",
+          "reason": "Third-party primary documentary text",
+          "original_value_sha256": "b9fc4e00877d200523cd869eeddd636fea6e84b5da4a1ac3abb08cda5abf8ba9"
+        }
+      ]
+    },
+    {
+      "file": "results/p5_verification.json",
+      "removed_fields": 1,
+      "original_sha256": "81fb03f5d7bd3a588227cd08a8d7c469e9c92f60ac84858d12376d6d3fa6dfec",
+      "public_sha256": "c8e5acb81286c347a6d3f859c39b0d87823f1d9cec63945d03803af72b807691",
+      "unchanged_scalar_leaves_outside_removed_documentary_fields": 6084,
+      "removed_field_details": [
+        {
+          "pointer": "/actual_native_multimodal_integration/result/response/citations/0/claim",
+          "reason": "Verbatim sequence from third-party PDF, including reproduced generated claims",
+          "original_value_sha256": "167b8e0d3e6db0ede478be88267f572dbd9287649815121198464c1d2c8e9470"
+        }
+      ]
+    },
+    {
+      "file": "results/p6_verification.json",
+      "removed_fields": 1,
+      "original_sha256": "f841439320649ff018967d803e45b9ce7bc0c629eae5acbefd88ecfb34b60cef",
+      "public_sha256": "ad04236948feeea4bbbb5734c5effc31307dc480f766a85a6a2c34e5e6df20b0",
+      "unchanged_scalar_leaves_outside_removed_documentary_fields": 1406,
+      "removed_field_details": [
+        {
+          "pointer": "/actual_UI_cases/image_question/response/citations/0/claim",
+          "reason": "Verbatim sequence from third-party PDF, including reproduced generated claims",
+          "original_value_sha256": "167b8e0d3e6db0ede478be88267f572dbd9287649815121198464c1d2c8e9470"
+        }
+      ]
+    },
+    {
+      "file": "results/p7_verification.json",
+      "removed_fields": 1,
+      "original_sha256": "66cc348656115ed153261a2f898314ff79a7646a5e20e342f63e8bf3c0f9f021",
+      "public_sha256": "601eb8c91292fb57c8d20d19e935300d14f353ef75e4ecce62c291b19b8df950",
+      "unchanged_scalar_leaves_outside_removed_documentary_fields": 3241,
+      "removed_field_details": [
+        {
+          "pointer": "/actual_encoder_regression_retest/response/citations/0/source_quote",
+          "reason": "Verbatim sequence from third-party PDF, including reproduced generated claims",
+          "original_value_sha256": "d0aed3a1620dca23a4ea2fad722173b02a1db4881ec74239862f6a1c884c65be"
+        }
+      ]
+    }
+  ],
+  "removed_documentary_fields": 681,
+  "numerical_experimental_metrics_and_historical_outcomes_preserved": true,
+  "new_inference": 0
+}

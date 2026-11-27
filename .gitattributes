@@ -1,0 +1,6 @@
+# Conserver les textes juridiques officiels octet pour octet sous Windows.
+LICENSE -text
+LICENSES/CC0-1.0.txt -text
+LICENSES/third-party/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# La notice amont Torch comporte des espaces finaux : conserver l'original.
+LICENSES/third-party/torch/LICENSE -whitespace

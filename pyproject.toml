@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maintidoc"
+version = "1.0.0"
+description = "RAG multimodal local et réponses documentaires sourcées du projet académique MAINTiDOC"
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "NOTICE.md", "THIRD_PARTY_NOTICES.md", "LICENSES/**/*"]
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "psycopg[binary]>=3.2,<4",
+    "python-dotenv>=1,<2",
+    "llama-index-core>=0.14,<0.15",
+    "PyMuPDF>=1.26,<1.28",
+    "torch==2.9.1+cu128",
+    "torchvision==0.24.1+cu128",
+    "sentence-transformers==6.3.0",
+    "pgvector>=0.5,<0.6",
+    "httpx>=0.29,<0.30",
+    "huggingface-hub>=1.31,<3",
+    "pydantic>=2.14,<3",
+    "langchain==1.5.2",
+    "langchain-ollama==1.2.0",
+    "streamlit==1.67.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = [
+    "integration: nécessite un service ou le PDF local selon le fichier de test",
+    "p2: extraction PDF locale",
+    "real_document: utilise le PDF fourni, absent des sources Git",
+    "p3: indexation et recherche multimodales",
+    "p4: RAG multimodal et réponses sourcées",
+    "p5: orchestration LangChain et frontières de confiance",
+    "p6: interface Streamlit, uploads et sources autorisées",
+    "p7: validation finale V1 et suffisance documentaire",
+    "real_models: modèles locaux réels préparés explicitement",
+]

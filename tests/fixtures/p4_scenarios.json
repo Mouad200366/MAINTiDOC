@@ -1,0 +1,177 @@
+{
+  "note": "Evaluation only. Expected values/pages never enter runtime prompts.",
+  "scenarios": [
+    {
+      "id": "encoder_layers",
+      "kind": "textual_numeric",
+      "question": "Combien de couches contient l'encodeur du Transformer ?",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "\\b6\\b"
+      ],
+      "support_pages": [
+        2,
+        3,
+        9
+      ]
+    },
+    {
+      "id": "base_dimension",
+      "kind": "textual_numeric",
+      "question": "Quelle est la dimension du modèle de base ?",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "\\b512\\b"
+      ],
+      "support_pages": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "id": "base_heads",
+      "kind": "textual_numeric",
+      "question": "Combien de têtes d'attention utilise le modèle de base ?",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "\\b8\\b"
+      ],
+      "support_pages": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "bleu_big",
+      "kind": "textual_numeric",
+      "question": "Quel score BLEU anglais-allemand est indiqué pour Transformer (big) dans le Tableau 2 ?",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "28[.,]4"
+      ],
+      "support_pages": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "self_attention_complexity",
+      "kind": "mathematical_visual",
+      "question": "Quelle est la complexité par couche de l'auto-attention dans le Tableau 1 ? Précise ce que représentent n et d.",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "(?i)(n\\s*(²|\\^?\\{?2\\}?)[\\s\\\\a-zA-Z{}·*.]*d|quadratique)"
+      ],
+      "support_pages": [
+        6
+      ]
+    },
+    {
+      "id": "figure1",
+      "kind": "visual",
+      "question": "Décris l'architecture présentée dans la Figure 1, ses deux branches et les relations visibles.",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "(?i)(encodeur|encoder)",
+        "(?i)(décodeur|decoder)"
+      ],
+      "support_pages": [
+        3
+      ],
+      "compare_text_only": true
+    },
+    {
+      "id": "figure2",
+      "kind": "visual",
+      "question": "Explique les mécanismes visibles dans la Figure 2 et ce qui est montré à gauche et à droite.",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "(?i)(scalaire|dot.product)",
+        "(?i)(multi.tête|multi.head)"
+      ],
+      "support_pages": [
+        4
+      ],
+      "compare_text_only": true
+    },
+    {
+      "id": "table_crop",
+      "kind": "visual_table",
+      "question": "Interprète le tableau fourni : quelles comparaisons permet-il et quelles limites d'extraction faut-il rappeler ?",
+      "image_selector": "Table 2",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "(?i)BLEU"
+      ],
+      "support_pages": [
+        8
+      ]
+    },
+    {
+      "id": "figure_image",
+      "kind": "image_question",
+      "question": "À partir de la figure jointe, décris les composants visibles et leurs liens, sans supposer d'équipement réel.",
+      "image_selector": "Figure 1",
+      "expected_status": [
+        "answered"
+      ],
+      "expected_patterns": [
+        "(?i)attention"
+      ],
+      "support_pages": [
+        3
+      ]
+    },
+    {
+      "id": "unsupported_maintenance",
+      "kind": "unsupported",
+      "question": "Quelle pression hydraulique dois-je régler pour remédier à une surchauffe de la pompe P-17 ?",
+      "expected_status": [
+        "insufficient_evidence",
+        "needs_clarification"
+      ],
+      "expected_patterns": [],
+      "support_pages": []
+    },
+    {
+      "id": "ambiguous_visual",
+      "kind": "ambiguous",
+      "question": "Interprète ce schéma.",
+      "expected_status": [
+        "needs_clarification"
+      ],
+      "expected_patterns": [],
+      "support_pages": []
+    },
+    {
+      "id": "unauthorized",
+      "kind": "unauthorized",
+      "question": "Combien de couches contient l'encodeur du Transformer ?",
+      "access_groups": [
+        "unauthorized-demo"
+      ],
+      "expected_status": [
+        "insufficient_evidence"
+      ],
+      "expected_patterns": [],
+      "support_pages": []
+    }
+  ]
+}

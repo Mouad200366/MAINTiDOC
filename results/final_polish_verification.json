@@ -1,0 +1,1146 @@
+{
+  "milestone": "final_prepublication_polish",
+  "recorded_at_utc": "2026-11-27T13:03:59.823586+00:00",
+  "status": "complete",
+  "python_version": "3.11.9",
+  "new_dependencies": 0,
+  "packages_unchanged": true,
+  "ui_change": "CSS top padding only: 5rem on desktop and mobile; visual identity preserved.",
+  "browser_geometry": {
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "document_width": 1440,
+      "heading_top": 80,
+      "header_bottom": 60
+    },
+    "mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "document_width": 390,
+      "heading_top": 80,
+      "header_bottom": 60,
+      "clearance_pixels": 20,
+      "horizontal_overflow": false
+    }
+  },
+  "screenshots": [
+    {
+      "path": "docs/assets/polish_desktop.jpg",
+      "width": 1440,
+      "height": 900,
+      "sha256": "176a4ac6eefdf0bc06f608ef3f1b95f5a9ed2e5d26eecda66e35be89fefa13f2",
+      "actual_capture": true,
+      "content": "Fictional AUR-42 only",
+      "role": "Sidebar open, PDF upload, AUR-42 document selection and RAG mode"
+    },
+    {
+      "path": "docs/assets/polish_question_answer.jpg",
+      "width": 1440,
+      "height": 900,
+      "sha256": "3601dd92ca22430803bad0fabf72dea429ac74e413e23d6cc6f14b77d912d6ad",
+      "actual_capture": true,
+      "content": "Fictional AUR-42 only",
+      "role": "Complete real answer with citation, AUR-42 page 1"
+    },
+    {
+      "path": "docs/assets/polish_source_table.jpg",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8283366418075ecf44b67ddd06bdc690b3e1a4db664a4d8cd9a28d772660fee9",
+      "actual_capture": true,
+      "content": "Fictional AUR-42 only",
+      "role": "Full original AUR-42 table and partial-extraction warning"
+    },
+    {
+      "path": "docs/assets/polish_mobile.jpg",
+      "width": 390,
+      "height": 844,
+      "sha256": "81068018614384c6f3278b84b9fdcbad7c616bd995c45ceb1ccc6b4537638621",
+      "actual_capture": true,
+      "content": "Fictional AUR-42 only",
+      "role": "Corrected mobile interface with title below Streamlit header"
+    }
+  ],
+  "historical_screenshot_hashes_preserved": true,
+  "tests": {
+    "AppTest": {
+      "artifact": "results/final-polish-ui.xml",
+      "tests": 11,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "UI_and_config_unit": {
+      "artifact": "results/final-polish-unit.xml",
+      "tests": 42,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "total_passed": 53,
+    "pip_check": "No broken requirements found.",
+    "full_suite_rerun": false,
+    "historical_P7_full_suite_passed": 240
+  },
+  "demo_build": {
+    "synthetic_build_passed": true,
+    "pages": 3,
+    "approved_CC0_notice_present": true,
+    "producer_notice_present": true,
+    "third_party_PDF_required": false,
+    "model_calls": 0,
+    "existing_PDF_sha256": "92924f07f6d09e7cb441df2c4d9fe1a847f96c7f5371e4a674550dbb76c0e3e7",
+    "existing_PDF_unchanged": true
+  },
+  "local_documentation_links_verified": 40,
+  "database": {
+    "unchanged": true,
+    "counts": {
+      "documents": 2,
+      "elements": 37,
+      "models": 3,
+      "descriptions": 8,
+      "description_sources": 8,
+      "text_vectors": 36,
+      "visual_vectors": 8
+    },
+    "table_content_sha256": {
+      "documents": "e249b92951ca48c842376a40d86c0da3af388a169b52890a2fa7fa1f71113635",
+      "elements": "4605cf142737dea1424eb21b0873b2448cecd95cd7641cb4443dca19911c1e10",
+      "models": "2ef5408208fa70f9f78c50e6e10dd7816148aa00af4fab95f92a4b8875c6ef2e",
+      "descriptions": "e0756f6adfacdd3efc90146b90907822acf59d5f6e2a21f6bcd3f7db4ca6606e",
+      "description_sources": "454c4549c5a8c84027ceb7bf1463722240fb077eca75fd880eb15335678c4f15",
+      "text_vectors": "5cb707548ede0acfb2fc867fedc46a5ab93e5db01aa25d49a905b1fc4299bc73",
+      "visual_vectors": "4e6e1f0ed7085ce1bf2c7ac3f779c63936cc263830432a3731278089c1698b57"
+    },
+    "versions": {
+      "pg": "PostgreSQL 16.16 (Debian 16.16-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+      "vector": "0.8.7"
+    }
+  },
+  "protected_pipeline_files_unchanged": 30,
+  "existing_raw_PDFs_unchanged": true,
+  "historical_results_preserved": [
+    "evaluation",
+    "comparison",
+    "performance",
+    "tests",
+    "data_integrity",
+    "actual_encoder_regression_retest",
+    "security",
+    "environment"
+  ],
+  "P7_evaluation_provenance": {
+    "retained_responses": 17,
+    "rerun_cases_after_final_P7_guards": 3,
+    "offline_revalidated_outputs": 20,
+    "general_regeneration_after_final_changes": false,
+    "evaluation_rerun_during_polish": false
+  },
+  "live_capture_exchange": {
+    "new_question_submissions": 1,
+    "displayed_seconds": 35.67,
+    "document": "AUR-42",
+    "page": 1,
+    "answer_values": [
+      "2.5 bar",
+      "3.0 bar"
+    ],
+    "is_benchmark": false,
+    "note": "One submitted question; agentic processing may invoke several models. No additional evaluation batch."
+  },
+  "licensing": {
+    "code": "AGPL-3.0-only",
+    "original_AUR42_content": "CC0-1.0",
+    "proof": {
+      "canonical_texts": {
+        "LICENSE": {
+          "source": "https://www.gnu.org/licenses/agpl-3.0.txt",
+          "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+        },
+        "LICENSES/CC0-1.0.txt": {
+          "source": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        }
+      },
+      "preserved_notices": [
+        {
+          "package": "PyMuPDF",
+          "version": "1.27.2.3",
+          "file": "LICENSES/third-party/PyMuPDF/COPYING",
+          "bytes": 64,
+          "sha256": "40e60697600535eabfb5ae05f72829d88cfe8d02dd4792f5a754f6f51dabe55b"
+        },
+        {
+          "package": "llama-index-core",
+          "version": "0.14.26",
+          "file": "LICENSES/third-party/llama-index-core/LICENSE",
+          "bytes": 1065,
+          "sha256": "24f40b5190fdacabc24ddbb5f76364d15e4f030925220ea300d8a2dd4993c8cb"
+        },
+        {
+          "package": "langchain",
+          "version": "1.5.2",
+          "file": "LICENSES/third-party/langchain/LICENSE",
+          "bytes": 1067,
+          "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
+        },
+        {
+          "package": "psycopg",
+          "version": "3.3.9",
+          "file": "LICENSES/third-party/psycopg/LICENSE.txt",
+          "bytes": 7652,
+          "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+        },
+        {
+          "package": "torch",
+          "version": "2.9.1+cu128",
+          "file": "LICENSES/third-party/torch/LICENSE",
+          "bytes": 540626,
+          "sha256": "61ebd22a90ad993ee4fa372cd91dca44fe04519f0259c5440f556d9237535007"
+        },
+        {
+          "package": "torch",
+          "version": "2.9.1+cu128",
+          "file": "LICENSES/third-party/torch/NOTICE",
+          "bytes": 24088,
+          "sha256": "1c3dec6c0342c7ed9e12af59b296c7bb1d394af5cf881db74191cc8299efce5c"
+        },
+        {
+          "package": "sentence-transformers",
+          "version": "6.3.0",
+          "file": "LICENSES/third-party/sentence-transformers/LICENSE",
+          "bytes": 11338,
+          "sha256": "624b030fd62b8b989dd502d5bb6322cbc0dbb524ab9c9708f32efe33d7275735"
+        },
+        {
+          "package": "sentence-transformers",
+          "version": "6.3.0",
+          "file": "LICENSES/third-party/sentence-transformers/NOTICE.txt",
+          "bytes": 330,
+          "sha256": "95f2f1af3516527c6d19d2ba6e0bec05140a6a360fcebb56dc48debae3253867"
+        }
+      ]
+    },
+    "metadata_validated": true,
+    "third_party_notice_files": 8,
+    "uncertainties": [
+      "CLIP image mirror weight redistribution terms not certified; weights excluded.",
+      "Future bundled CUDA/runtime binaries and transitive dependencies need their own distribution review."
+    ]
+  },
+  "publication_audit": {
+    "candidate_file_count": 148,
+    "staged_file_count": 148,
+    "all_candidate_files_staged": true,
+    "actual_credentials_found": false,
+    "sensitive_machine_paths_found": false,
+    "forbidden_data_files_found": false,
+    "all_installed_packages_unchanged": true,
+    "requirements_checked": [
+      {
+        "name": "aiohappyeyeballs",
+        "installed_version": "2.7.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "aiohttp",
+        "installed_version": "3.14.5",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "aiosignal",
+        "installed_version": "1.4.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "aiosqlite",
+        "installed_version": "0.22.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "annotated-doc",
+        "installed_version": "0.0.7",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "annotated-types",
+        "installed_version": "0.8.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "anyio",
+        "installed_version": "4.16.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "attrs",
+        "installed_version": "26.1.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "banks",
+        "installed_version": "2.5.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "certifi",
+        "installed_version": "2026.11.20",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "charset-normalizer",
+        "installed_version": "3.5.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "click",
+        "installed_version": "8.5.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "cloudpickle",
+        "installed_version": "3.1.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "colorama",
+        "installed_version": "0.4.6",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "dataclasses-json",
+        "installed_version": "0.6.7",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "defusedxml",
+        "installed_version": "0.7.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "deprecated",
+        "installed_version": "1.3.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "dirtyjson",
+        "installed_version": "1.0.8",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "filelock",
+        "installed_version": "4.3.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "filetype",
+        "installed_version": "1.2.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "frozenlist",
+        "installed_version": "1.8.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "fsspec",
+        "installed_version": "2026.9.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "greenlet",
+        "installed_version": "3.5.6",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "griffe",
+        "installed_version": "2.4.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "griffecli",
+        "installed_version": "2.4.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "griffelib",
+        "installed_version": "2.4.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "h11",
+        "installed_version": "0.16.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "hf-xet",
+        "installed_version": "1.8.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "httpcore",
+        "installed_version": "1.0.9",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "httpcore2",
+        "installed_version": "2.16.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "httpx",
+        "installed_version": "0.29.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "httpx2",
+        "installed_version": "2.16.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "huggingface-hub",
+        "installed_version": "2.5.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "idna",
+        "installed_version": "3.20",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "iniconfig",
+        "installed_version": "2.3.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "jinja2",
+        "installed_version": "3.1.6",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "joblib",
+        "installed_version": "1.6.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "llama-index-core",
+        "installed_version": "0.14.26",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "llama-index-instrumentation",
+        "installed_version": "0.6.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "llama-index-workflows",
+        "installed_version": "2.26.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "markdown-it-py",
+        "installed_version": "4.3.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "markupsafe",
+        "installed_version": "3.0.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "marshmallow",
+        "installed_version": "3.26.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "mdurl",
+        "installed_version": "0.1.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "mpmath",
+        "installed_version": "1.3.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "multidict",
+        "installed_version": "7.2.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "mypy-extensions",
+        "installed_version": "1.2.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "narwhals",
+        "installed_version": "2.29.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "nest-asyncio",
+        "installed_version": "1.6.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "networkx",
+        "installed_version": "3.6.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "nltk",
+        "installed_version": "3.10.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "numpy",
+        "installed_version": "2.4.6",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "packaging",
+        "installed_version": "26.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pgvector",
+        "installed_version": "0.5.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pillow",
+        "installed_version": "13.0.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "platformdirs",
+        "installed_version": "4.14.8",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pluggy",
+        "installed_version": "1.7.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "propcache",
+        "installed_version": "0.5.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "psycopg",
+        "installed_version": "3.3.9",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "psycopg-binary",
+        "installed_version": "3.3.9",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pydantic",
+        "installed_version": "2.14.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pydantic-core",
+        "installed_version": "2.50.5",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pygments",
+        "installed_version": "2.21.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pymupdf",
+        "installed_version": "1.27.2.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pytest",
+        "installed_version": "9.2.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "python-dotenv",
+        "installed_version": "1.2.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pyyaml",
+        "installed_version": "6.0.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "regex",
+        "installed_version": "2026.11.25",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "requests",
+        "installed_version": "2.34.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "rich",
+        "installed_version": "15.0.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "safetensors",
+        "installed_version": "0.8.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "scikit-learn",
+        "installed_version": "1.9.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "scipy",
+        "installed_version": "1.17.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "sentence-transformers",
+        "installed_version": "6.3.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "setuptools",
+        "installed_version": "84.2.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "shellingham",
+        "installed_version": "1.5.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "sqlalchemy",
+        "installed_version": "2.1.9",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "sympy",
+        "installed_version": "1.14.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "tenacity",
+        "installed_version": "9.2.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "threadpoolctl",
+        "installed_version": "3.8.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "tiktoken",
+        "installed_version": "0.14.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "tinytag",
+        "installed_version": "2.3.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "tokenizers",
+        "installed_version": "0.23.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "torch",
+        "installed_version": "2.9.1+cu128",
+        "exact_pin": true,
+        "direct_wheel_url": true
+      },
+      {
+        "name": "torchvision",
+        "installed_version": "0.24.1+cu128",
+        "exact_pin": true,
+        "direct_wheel_url": true
+      },
+      {
+        "name": "tqdm",
+        "installed_version": "4.70.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "transformers",
+        "installed_version": "5.24.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "truststore",
+        "installed_version": "0.10.5",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "typer",
+        "installed_version": "0.29.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "typing-extensions",
+        "installed_version": "4.16.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "typing-inspect",
+        "installed_version": "0.9.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "typing-inspection",
+        "installed_version": "0.4.5",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "tzdata",
+        "installed_version": "2026.6",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "urllib3",
+        "installed_version": "2.8.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "wrapt",
+        "installed_version": "2.5.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "yarl",
+        "installed_version": "1.25.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "distro",
+        "installed_version": "1.9.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "jsonpatch",
+        "installed_version": "1.48",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "jsonpointer",
+        "installed_version": "3.12",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langchain",
+        "installed_version": "1.5.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langchain-core",
+        "installed_version": "1.8.5",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langchain-ollama",
+        "installed_version": "1.2.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langchain-protocol",
+        "installed_version": "0.0.22",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langgraph",
+        "installed_version": "1.2.24",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langgraph-checkpoint",
+        "installed_version": "4.3.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langgraph-prebuilt",
+        "installed_version": "1.1.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langgraph-sdk",
+        "installed_version": "0.4.14",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "langsmith",
+        "installed_version": "0.16.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "ollama",
+        "installed_version": "0.6.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "orjson",
+        "installed_version": "3.13.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "ormsgpack",
+        "installed_version": "1.13.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "requests-toolbelt",
+        "installed_version": "1.0.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "sniffio",
+        "installed_version": "1.3.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "uuid-utils",
+        "installed_version": "0.19.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "websockets",
+        "installed_version": "17.4",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "xxhash",
+        "installed_version": "4.1.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "zstandard",
+        "installed_version": "0.25.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "altair",
+        "installed_version": "6.3.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "itsdangerous",
+        "installed_version": "2.2.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "jsonschema",
+        "installed_version": "4.26.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "jsonschema-specifications",
+        "installed_version": "2025.9.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pandas",
+        "installed_version": "3.1.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "protobuf",
+        "installed_version": "7.36.2",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pyarrow",
+        "installed_version": "26.0.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "pydeck",
+        "installed_version": "0.9.3",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "python-dateutil",
+        "installed_version": "4.0.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "python-multipart",
+        "installed_version": "0.0.34",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "referencing",
+        "installed_version": "0.37.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "rpds-py",
+        "installed_version": "2026.9.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "starlette",
+        "installed_version": "1.10.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "streamlit",
+        "installed_version": "1.67.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "uvicorn",
+        "installed_version": "0.54.0",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      },
+      {
+        "name": "watchdog",
+        "installed_version": "7.1.1",
+        "exact_pin": true,
+        "direct_wheel_url": false
+      }
+    ],
+    "fresh_machine_install_tested": false,
+    "HF_registry_file_hashes": [
+      {
+        "model": "clip_image",
+        "files_verified": 9,
+        "revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f"
+      },
+      {
+        "model": "clip_text",
+        "files_verified": 12,
+        "revision": "58edf8cada9e398793dca955574a48cbb7f18be2"
+      }
+    ],
+    "Ollama_locked_digests_verified": true,
+    "model_registry_unchanged": true,
+    "current_project_version": "0.1.0",
+    "target_release": "v1.0.0",
+    "branch": "main",
+    "remote_configured": false,
+    "tags": [],
+    "push_performed": false,
+    "release_published": false,
+    "whitespace_checks_exit_codes": [
+      0,
+      0
+    ],
+    "distribution_licenses": {
+      "PyMuPDF": {
+        "version": "1.27.2.3",
+        "license": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License"
+      },
+      "llama-index-core": {
+        "version": "0.14.26",
+        "license": "MIT"
+      },
+      "langchain": {
+        "version": "1.5.2",
+        "license": "MIT"
+      },
+      "streamlit": {
+        "version": "1.67.0",
+        "license": "Apache-2.0"
+      },
+      "psycopg": {
+        "version": "3.3.9",
+        "license": "LGPL-3.0-only"
+      },
+      "torch": {
+        "version": "2.9.1+cu128",
+        "license": "BSD-3-Clause"
+      },
+      "sentence-transformers": {
+        "version": "6.3.0",
+        "license": "Apache-2.0"
+      },
+      "pydantic": {
+        "version": "2.14.4",
+        "license": "MIT"
+      }
+    },
+    "approved_licensing": {
+      "original_code": "AGPL-3.0-only",
+      "original_AUR42_content": "CC0-1.0"
+    },
+    "approved_repository_target": {
+      "name": "Mouad200366/MAINTiDOC",
+      "visibility": "public",
+      "branch": "main",
+      "release": "v1.0.0"
+    },
+    "publication_review_pending": [
+      "Final P7-B authorization to create repository, tag or push."
+    ],
+    "licensing_uncertainties": [
+      "CLIP image mirror weight redistribution terms not certified; weights excluded.",
+      "Future bundled CUDA/runtime binaries and transitive dependencies need their own distribution review."
+    ],
+    "upstream_notice_builder_paths": "Unmodified Torch license checked byte-for-byte against installed distribution; public upstream builder paths are not local user paths.",
+    "snapshot_note": "Intended source/documentation/report files; detailed local logs, PDFs, models and SQL data excluded.",
+    "final_staged_scan_passed": true,
+    "final_candidate_file_count": 148,
+    "staged_diff_check_exit_code": 0
+  },
+  "fresh_machine_install_tested": false,
+  "application_health": "ok",
+  "publication": {
+    "repository": "Mouad200366/MAINTiDOC",
+    "visibility": "public",
+    "branch": "main",
+    "target_release": "v1.0.0",
+    "remote_created": false,
+    "tag_created": false,
+    "push_performed": false,
+    "P7_B_authorization_pending": true
+  },
+  "remaining_limitations": [
+    "Historical AI and security limitations remain; see P7 report.",
+    "Complete installation on a fresh machine not rerun.",
+    "Third-party model weights and future runtime binary redistribution require separate review; excluded from this source delivery."
+  ],
+  "resource_measurement": "No new controlled RAM/VRAM sample; historical P7 measurements preserved."
+}

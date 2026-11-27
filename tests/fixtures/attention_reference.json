@@ -1,0 +1,74 @@
+{
+  "description": "Cibles de validation propres au PDF fourni ; jamais utilisées pour générer ou compléter les éléments.",
+  "sha256": "3c5f5a2cb399bc8fdff13f5d6da8987e185e27695307360de52bc4ea3c8e5af3",
+  "page_count": 11,
+  "locations": [
+    {
+      "label": "Figure 1",
+      "role": "logical_figure",
+      "page": 3
+    },
+    {
+      "label": "Figure 2",
+      "role": "logical_figure",
+      "page": 4
+    },
+    {
+      "label": "Table 1",
+      "role": "table",
+      "page": 6
+    },
+    {
+      "label": "Table 2",
+      "role": "table",
+      "page": 8
+    },
+    {
+      "label": "Table 3",
+      "role": "table",
+      "page": 9
+    }
+  ],
+  "facts": [
+    {
+      "name": "encoder_layers",
+      "kind": "text_pattern",
+      "pages": [
+        2
+      ],
+      "pattern": "Encoder:[\\s\\S]*?N\\s*=\\s*(?P<value>\\d+)",
+      "expected": 6
+    },
+    {
+      "name": "base_model_dimension",
+      "kind": "text_pattern",
+      "pages": [
+        3,
+        5
+      ],
+      "pattern": "dmodel\\s*=\\s*(?P<value>\\d+)",
+      "expected": 512
+    },
+    {
+      "name": "transformer_big_en_de_bleu",
+      "kind": "table_cell",
+      "table_label": "Table 2",
+      "row_label": "Transformer (big)",
+      "column_contains": [
+        "BLEU",
+        "EN-DE"
+      ],
+      "expected": 28.4
+    },
+    {
+      "name": "base_attention_heads",
+      "kind": "table_cell",
+      "table_label": "Table 3",
+      "row_label": "base",
+      "column_contains": [
+        "h"
+      ],
+      "expected": 8
+    }
+  ]
+}

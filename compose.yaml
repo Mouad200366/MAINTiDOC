@@ -1,0 +1,24 @@
+name: maintidoc
+
+services:
+  db:
+    image: ${MAINTIDOC_DB_IMAGE:-pgvector/pgvector:pg16}
+    container_name: maintidoc-db
+    environment:
+      POSTGRES_DB: maintidoc
+      POSTGRES_USER: maintidoc
+      POSTGRES_PASSWORD: ${MAINTIDOC_DB_PASSWORD:?Générer .env avec scripts/create_env.py}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/001_enable_vector.sql:/docker-entrypoint-initdb.d/001_enable_vector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U maintidoc -d maintidoc"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 10s
+
+volumes:
+  pgdata:

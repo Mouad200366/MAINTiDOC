@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "sentence_transformers_version": "6.3.0",
+  "library_versions": {
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.24.1"
+  },
+  "ollama_version": "0.32.1",
+  "bge": {
+    "identifier": "bge-m3:latest",
+    "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "size_bytes": 1157672605,
+    "quantization": "F16",
+    "parameter_size": "566.70M",
+    "license": "MIT",
+    "model_info": {
+      "bert.attention.causal": false,
+      "bert.attention.head_count": 16,
+      "bert.attention.layer_norm_epsilon": 1e-05,
+      "bert.block_count": 24,
+      "bert.context_length": 8192,
+      "bert.embedding_length": 1024,
+      "bert.feed_forward_length": 4096,
+      "bert.pooling_type": 2,
+      "general.architecture": "bert",
+      "general.file_type": 1,
+      "general.license": "mit",
+      "general.parameter_count": 566703104,
+      "general.quantization_version": 2,
+      "general.size_label": "567M",
+      "general.tags": null,
+      "general.type": "model",
+      "tokenizer.ggml.add_bos_token": true,
+      "tokenizer.ggml.add_eos_token": true,
+      "tokenizer.ggml.add_space_prefix": true,
+      "tokenizer.ggml.bos_token_id": 0,
+      "tokenizer.ggml.cls_token_id": 0,
+      "tokenizer.ggml.eos_token_id": 2,
+      "tokenizer.ggml.mask_token_id": 250001,
+      "tokenizer.ggml.model": "t5",
+      "tokenizer.ggml.padding_token_id": 1,
+      "tokenizer.ggml.pre": "default",
+      "tokenizer.ggml.precompiled_charsmap": null,
+      "tokenizer.ggml.remove_extra_whitespaces": true,
+      "tokenizer.ggml.scores": null,
+      "tokenizer.ggml.seperator_token_id": 2,
+      "tokenizer.ggml.token_type": null,
+      "tokenizer.ggml.token_type_count": 1,
+      "tokenizer.ggml.tokens": null,
+      "tokenizer.ggml.unknown_token_id": 3
+    },
+    "capabilities": [
+      "embedding"
+    ]
+  },
+  "qwen": {
+    "identifier": "qwen3-vl:4b-instruct-q4_K_M",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "size_bytes": 3337225651,
+    "quantization": "Q4_K_M",
+    "parameter_size": "4.0B",
+    "license": "Apache-2.0",
+    "model_info": {
+      "general.architecture": "qwen3vl",
+      "general.file_type": 15,
+      "general.parameter_count": 4022468096,
+      "general.quantization_version": 2,
+      "qwen3vl.attention.head_count": 32,
+      "qwen3vl.attention.head_count_kv": 8,
+      "qwen3vl.attention.key_length": 128,
+      "qwen3vl.attention.layer_norm_rms_epsilon": 1e-06,
+      "qwen3vl.attention.value_length": 128,
+      "qwen3vl.block_count": 36,
+      "qwen3vl.context_length": 262144,
+      "qwen3vl.embedding_length": 2560,
+      "qwen3vl.feed_forward_length": 9728,
+      "qwen3vl.n_deepstack_layers": 3,
+      "qwen3vl.rope.dimension_sections": null,
+      "qwen3vl.rope.freq_base": 5000000,
+      "tokenizer.ggml.add_eos_token": false,
+      "tokenizer.ggml.add_padding_token": false,
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.eos_token_ids": null,
+      "tokenizer.ggml.merges": null,
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.scores": null,
+      "tokenizer.ggml.token_type": null,
+      "tokenizer.ggml.tokens": null
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools"
+    ]
+  },
+  "clip_image": {
+    "identifier": "sentence-transformers/clip-ViT-B-32",
+    "revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "local_path": "models/huggingface/clip-image/327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "selected_download_bytes": 606651129,
+    "license": "not_declared_in_mirror",
+    "license_upstream": "MIT (OpenAI CLIP)",
+    "license_upstream_source": "https://github.com/openai/CLIP/blob/main/LICENSE",
+    "download_seconds": 76.937,
+    "quantization": "unquantized checkpoint",
+    "weights": [
+      {
+        "path": "0_CLIPModel/model.safetensors",
+        "bytes": 605157884,
+        "sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d",
+        "tensor_dtypes": [
+          "F32",
+          "I64"
+        ]
+      }
+    ],
+    "files": [
+      {
+        "path": "0_CLIPModel/config.json",
+        "bytes": 4025,
+        "sha256": "f77ab2f54a03090c5dcac397670c254c39cd7a311611cafb5a79de3b07cd13ff"
+      },
+      {
+        "path": "0_CLIPModel/merges.txt",
+        "bytes": 524619,
+        "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+      },
+      {
+        "path": "0_CLIPModel/model.safetensors",
+        "bytes": 605157884,
+        "sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d"
+      },
+      {
+        "path": "0_CLIPModel/preprocessor_config.json",
+        "bytes": 316,
+        "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+      },
+      {
+        "path": "0_CLIPModel/special_tokens_map.json",
+        "bytes": 389,
+        "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+      },
+      {
+        "path": "0_CLIPModel/tokenizer_config.json",
+        "bytes": 604,
+        "sha256": "3edc310a85caaac28f2bfbd70be572f8b52c1b8661a4f92c25d8810ef29a3224"
+      },
+      {
+        "path": "0_CLIPModel/vocab.json",
+        "bytes": 961143,
+        "sha256": "3f0c4f7d2086b61b38487075278ea9ed04edb53a03cbb045b86c27190fa8fb69"
+      },
+      {
+        "path": "config_sentence_transformers.json",
+        "bytes": 116,
+        "sha256": "7ce74d59a1f531a538d4daf3df7058d4a6ab724768da0929a38deabe90fabd3b"
+      },
+      {
+        "path": "modules.json",
+        "bytes": 122,
+        "sha256": "c05ee467d00d460b77a264597d9af76121e3e87300ae0777f3c8fdb9babaaa79"
+      }
+    ]
+  },
+  "clip_text": {
+    "identifier": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+    "revision": "58edf8cada9e398793dca955574a48cbb7f18be2",
+    "local_path": "models/huggingface/clip-multilingual/58edf8cada9e398793dca955574a48cbb7f18be2",
+    "selected_download_bytes": 543485296,
+    "license": "apache-2.0",
+    "license_upstream": null,
+    "license_upstream_source": null,
+    "download_seconds": 151.094,
+    "quantization": "unquantized checkpoint",
+    "weights": [
+      {
+        "path": "2_Dense/model.safetensors",
+        "bytes": 1572984,
+        "sha256": "d12568dc7300970a4d3dbb49068ad16cd89b99840b74b026f8e48071e9414f74",
+        "tensor_dtypes": [
+          "F32"
+        ]
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 538947416,
+        "sha256": "7b968c09938603158413ea2c91af82e82158ebb6db901a6cf97c28ce7d7ebc6d",
+        "tensor_dtypes": [
+          "F32"
+        ]
+      }
+    ],
+    "files": [
+      {
+        "path": "1_Pooling/config.json",
+        "bytes": 190,
+        "sha256": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56"
+      },
+      {
+        "path": "2_Dense/config.json",
+        "bytes": 115,
+        "sha256": "48f4dfaf605a6c2869cd200970e54911c6c15053781d2bdcf3e81e89e77662ed"
+      },
+      {
+        "path": "2_Dense/model.safetensors",
+        "bytes": 1572984,
+        "sha256": "d12568dc7300970a4d3dbb49068ad16cd89b99840b74b026f8e48071e9414f74"
+      },
+      {
+        "path": "config.json",
+        "bytes": 572,
+        "sha256": "edc12f518bfc445dedfe8a7c58374ea659525e0b6e67814686bd6cd57f90f8b3"
+      },
+      {
+        "path": "config_sentence_transformers.json",
+        "bytes": 122,
+        "sha256": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8"
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 538947416,
+        "sha256": "7b968c09938603158413ea2c91af82e82158ebb6db901a6cf97c28ce7d7ebc6d"
+      },
+      {
+        "path": "modules.json",
+        "bytes": 341,
+        "sha256": "f83ea5d68ac85ec15f650b350f0dc37b03d63abd60442f518e14c06f479beee6"
+      },
+      {
+        "path": "sentence_bert_config.json",
+        "bytes": 53,
+        "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 112,
+        "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 1961847,
+        "sha256": "5b4e1a8171c81dfd666ae40265b9530c6e0b3d53923fe8ac493dcc84229adf81"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 371,
+        "sha256": "8f66d0ad85be46afc77e0bbf48312cff326ddb9e7290926df96a8228d69a814e"
+      },
+      {
+        "path": "vocab.txt",
+        "bytes": 995526,
+        "sha256": "fe0fda7c425b48c516fc8f160d594c8022a0808447475c1a7c6d6479763f310c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "query": "Combien de couches contient l'encodeur du Transformer ?",
+    "primary_mode": "text",
+    "relevant_pages": [
+      2,
+      3
+    ]
+  },
+  {
+    "query": "Quelle est la dimension du modèle de base ?",
+    "primary_mode": "text",
+    "relevant_pages": [
+      3,
+      5,
+      9
+    ]
+  },
+  {
+    "query": "Schéma de l'architecture encodeur-décodeur du Transformer.",
+    "primary_mode": "visual",
+    "relevant_pages": [
+      3
+    ]
+  },
+  {
+    "query": "Mécanisme d'attention multi-têtes.",
+    "primary_mode": "visual",
+    "relevant_pages": [
+      4
+    ]
+  },
+  {
+    "query": "Scores BLEU anglais-allemand du Transformer.",
+    "primary_mode": "table",
+    "relevant_pages": [
+      8
+    ]
+  },
+  {
+    "query": "Nombre de têtes d'attention du modèle de base.",
+    "primary_mode": "table",
+    "relevant_pages": [
+      9
+    ]
+  }
+]

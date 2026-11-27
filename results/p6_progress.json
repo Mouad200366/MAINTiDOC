@@ -1,0 +1,354 @@
+{
+  "milestone": "P6",
+  "implementation_status": "P6_complete_with_documented_backend_limitations",
+  "updated_at_utc": "2026-11-27T01:44:14.383782+00:00",
+  "completed": [
+    {
+      "id": "baseline",
+      "summary": "Consignes P6, backend et rapport P5 inspectés. Base de référence : 170 tests réussis, limites de sécurité/sémantique conservées.",
+      "tests": {
+        "baseline_report": 170
+      },
+      "changed_files": [
+        "results/p6_environment_before.json",
+        "results/p6_existing_constraints.txt"
+      ]
+    },
+    {
+      "id": "dependencies",
+      "summary": "Streamlit 1.67.0 installé avec 15 dépendances nécessaires nouvelles, aucune version existante modifiée ; pip check réussi. AppTest supporte réellement uploads et images.",
+      "changed_files": [
+        "requirements.txt",
+        "pyproject.toml",
+        ".gitignore",
+        "results/p6_dependency_diff.json"
+      ],
+      "tests": {
+        "pip_check_exit_code": 0,
+        "added_packages": 16,
+        "changed_existing_packages": 0
+      },
+      "completed_at_utc": "2026-11-27T01:02:35.148164+00:00"
+    },
+    {
+      "id": "backend-and-ui-draft",
+      "summary": "Validations, adaptateur P2-P5, sources réhydratées, verrou et interface française implémentés ; vérifications en cours.",
+      "changed_files": [
+        "app.py",
+        ".streamlit/config.toml",
+        "src/maintidoc/ui/uploads.py",
+        "src/maintidoc/ui/service.py",
+        "src/maintidoc/ui/app.py",
+        "scripts/p6_checkpoint.py"
+      ],
+      "tests": {},
+      "completed_at_utc": "2026-11-27T01:04:49.295296+00:00"
+    },
+    {
+      "id": "upload-and-source-unit-tests",
+      "summary": "27 tests unitaires réussis : fichiers, confinement, doublons sans inférence, autorisations, verrou et limite de détection encodée.",
+      "changed_files": [
+        "tests/test_p6_unit.py",
+        "src/maintidoc/ui/uploads.py",
+        "src/maintidoc/ui/service.py"
+      ],
+      "tests": {
+        "passed": 27,
+        "failed": 0,
+        "xml": "results/p6-unit-initial.xml"
+      },
+      "completed_at_utc": "2026-11-27T01:10:20.703023+00:00"
+    },
+    {
+      "id": "apptest-initial-diagnostics",
+      "summary": "Premier lot : 34 réussites, 4 échecs de ciblage des uploaders dans le harnais AppTest ; sélection par clés corrigée, aucun résultat modèle fabriqué.",
+      "changed_files": [
+        "tests/test_p6_apptest.py"
+      ],
+      "tests": {
+        "passed": 34,
+        "failed": 4,
+        "xml": "results/p6-ui-unit-initial.xml"
+      },
+      "completed_at_utc": "2026-11-27T01:10:20.716404+00:00"
+    },
+    {
+      "id": "ui-apptest-unit",
+      "summary": "40 tests unitaires et AppTest réussis : upload explicite, erreurs, aperçu/sources, reset, absence de double inférence et aucun HTML non fiable.",
+      "changed_files": [
+        "tests/test_p6_apptest.py",
+        "tests/test_p6_unit.py",
+        "src/maintidoc/ui/app.py",
+        "src/maintidoc/ui/service.py"
+      ],
+      "tests": {
+        "passed": 40,
+        "failed": 0,
+        "xml": "results/p6-ui-unit.xml",
+        "development_failures_preserved": [
+          "4 widget-selector errors",
+          "1 assertion on escaped Markdown"
+        ]
+      },
+      "completed_at_utc": "2026-11-27T01:12:32.543348+00:00"
+    },
+    {
+      "id": "actual-ui-existing_pdf_duplicate",
+      "summary": "Scénario UI réel terminé : existing_pdf_duplicate",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "duplicate_status": "already_indexed",
+        "seconds": 1.547
+      },
+      "completed_at_utc": "2026-11-27T01:14:38.211429+00:00"
+    },
+    {
+      "id": "actual-ui-new_pdf_indexing",
+      "summary": "Scénario UI réel terminé : new_pdf_indexing",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "duplicate_status": "already_indexed",
+        "fixture_deleted": true
+      },
+      "completed_at_utc": "2026-11-27T01:14:54.048468+00:00"
+    },
+    {
+      "id": "actual-ui-classic_text",
+      "summary": "Scénario UI réel terminé : classic_text",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "mode": "Classique",
+        "seconds": 40.535,
+        "source_pages": [
+          8
+        ],
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T01:15:37.032258+00:00"
+    },
+    {
+      "id": "actual-ui-agentic_text",
+      "summary": "Scénario UI réel terminé : agentic_text",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "mode": "Agentique",
+        "seconds": 31.884,
+        "source_pages": [
+          2,
+          9
+        ],
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T01:16:11.379036+00:00"
+    },
+    {
+      "id": "actual-ui-image_question",
+      "summary": "Scénario UI réel terminé : image_question",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "mode": "Agentique",
+        "seconds": 29.248,
+        "source_pages": [
+          4
+        ],
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T01:16:42.568570+00:00"
+    },
+    {
+      "id": "actual-ui-unsupported_question",
+      "summary": "Scénario UI réel terminé : unsupported_question",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "mode": "Agentique",
+        "seconds": 32.025,
+        "source_pages": [
+          7,
+          8,
+          9
+        ],
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T01:17:16.291344+00:00"
+    },
+    {
+      "id": "actual-ui-private_access",
+      "summary": "Scénario UI réel terminé : private_access",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json"
+      ],
+      "tests": {
+        "passed": true,
+        "status": "denied"
+      },
+      "completed_at_utc": "2026-11-27T01:17:16.358419+00:00"
+    },
+    {
+      "id": "actual-ui-phase",
+      "summary": "7 intégrations UI réelles réussies, avec indexation explicite d’une fixture puis nettoyage contrôlé ; doublon sans modèle, questions des deux modes et image affichée.",
+      "changed_files": [
+        "tests/test_p6_integration.py",
+        "results/p6_actual_ui.json",
+        "results/p6-actual-ui.xml"
+      ],
+      "tests": {
+        "passed": 7,
+        "failed": 0,
+        "seconds": 163.541,
+        "cases": [
+          "existing_pdf_duplicate",
+          "new_pdf_indexing",
+          "classic_text",
+          "agentic_text",
+          "image_question",
+          "unsupported_question",
+          "private_access"
+        ]
+      },
+      "completed_at_utc": "2026-11-27T01:18:42.017523+00:00"
+    },
+    {
+      "id": "local-startup",
+      "summary": "Streamlit démarré réellement ; endpoint de santé OK et écoute vérifiée exclusivement sur 127.0.0.1:8501.",
+      "changed_files": [
+        "app.py",
+        ".streamlit/config.toml",
+        "results/p6_server.json"
+      ],
+      "tests": {
+        "health_passed": true,
+        "listening_addresses": [
+          "127.0.0.1"
+        ],
+        "startup_probe_seconds": 1.426
+      },
+      "completed_at_utc": "2026-11-27T01:20:59.710428+00:00"
+    },
+    {
+      "id": "regression-suite",
+      "summary": "210 tests hors intégrations P6 réussis, dont les 170 tests existants ; avec les 7 intégrations UI réelles, 217 tests distincts validés.",
+      "changed_files": [
+        "results/p6-regression.xml",
+        "results/p6-actual-ui.xml"
+      ],
+      "tests": {
+        "passed": 217,
+        "existing_preserved": 170,
+        "P6_unit_and_mock_AppTest": 40,
+        "P6_actual_integration": 7,
+        "failed": 0,
+        "skipped": 0
+      },
+      "completed_at_utc": "2026-11-27T01:26:48.185164+00:00"
+    },
+    {
+      "id": "browser-first-pass",
+      "summary": "Navigateur réel : PDF professeur visible, mode agentique, réponse 8 têtes et source p5 en 30.87 s. Ajustement de disposition en ligne pour le premier affichage étroit.",
+      "changed_files": [
+        "src/maintidoc/ui/app.py"
+      ],
+      "tests": {
+        "actual_browser_query": true,
+        "source_page": 5,
+        "displayed_seconds": 30.87
+      },
+      "completed_at_utc": "2026-11-27T01:26:48.195273+00:00"
+    },
+    {
+      "id": "browser-and-responsive",
+      "summary": "Navigateur réel et mobile 390x844 vérifiés, aucune largeur débordante ; Figure 2 originale affichée, quatre captures réelles enregistrées.",
+      "changed_files": [
+        "results/p6_screenshots/01_accueil.jpg",
+        "results/p6_screenshots/02_mobile.jpg",
+        "results/p6_screenshots/03_reponse.jpg",
+        "results/p6_screenshots/04_source.jpg"
+      ],
+      "tests": {
+        "actual_browser": true,
+        "mobile_overflow": false,
+        "post_layout_AppTest_passed": 11
+      },
+      "completed_at_utc": "2026-11-27T01:38:04.664727+00:00"
+    },
+    {
+      "id": "documentation",
+      "summary": "README et architecture actualises : demarrage, workflows, reprise, preuves et limites reelles.",
+      "changed_files": [
+        "README.md",
+        "docs/architecture.md"
+      ],
+      "tests": {},
+      "completed_at_utc": "2026-11-27T01:41:11.515469+00:00"
+    },
+    {
+      "id": "final-layout-AppTest",
+      "summary": "Disposition finale et legende du document actif : 11 AppTest reussis, aucune inference rejouee.",
+      "changed_files": [
+        "src/maintidoc/ui/app.py",
+        "results/p6-ui-layout.xml"
+      ],
+      "tests": {
+        "passed": 11,
+        "failed": 0
+      },
+      "completed_at_utc": "2026-11-27T01:43:37.941802+00:00"
+    },
+    {
+      "id": "final-verification-report",
+      "summary": "Rapport compile depuis executions reelles, integrite SQL/PDF/modeles et absence de secrets verifiees.",
+      "changed_files": [
+        "scripts/compile_p6_report.py",
+        "results/p6_verification.json"
+      ],
+      "tests": {
+        "unique_passed": 217,
+        "existing_tables_unchanged": true,
+        "pip_check_exit_code": 0,
+        "screenshots": 4
+      },
+      "completed_at_utc": "2026-11-27T01:43:44.669061+00:00"
+    },
+    {
+      "id": "git-hygiene-and-completion",
+      "summary": "P6 termine : interface, preuves reelles, documentation, exclusion des secrets/donnees et hygiene Git verifiees. Arret avant P7.",
+      "changed_files": [
+        "results/p6_progress.json",
+        "results/p6_verification.json"
+      ],
+      "tests": {
+        "unique_passed": 217,
+        "post_layout_AppTest_passed": 11,
+        "staged_diff_check_exit_code": 0,
+        "forbidden_paths_in_index": false
+      },
+      "completed_at_utc": "2026-11-27T01:44:14.383782+00:00"
+    }
+  ],
+  "remaining": [],
+  "status": "complete"
+}

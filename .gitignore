@@ -1,0 +1,98 @@
+# Environnement et secrets
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python et outils
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+# Données, modèles et sorties volumineuses
+data/raw/*
+!data/raw/.gitkeep
+models/
+weights/
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+# Stockage, journaux et temporaires
+postgres-data/
+pgdata/
+*.sqlite*
+*.db
+*.log
+*.tmp
+*.xml
+tmp/
+temp/
+results/*
+!results/.gitkeep
+!results/p1_verification.json
+# Éditeurs
+.vscode/
+.idea/
+
+# P2 : documents et extractions locales
+data/processed/
+!results/p2_verification.json
+
+# P3 : caches et index locaux
+data/cache/
+data/indexed/
+.cache/
+*.npz
+*.npy
+!results/p3_verification.json
+
+# P4 : seul le rapport de preuve est suivi
+!results/p4_verification.json
+
+# P5 : checkpoints et rapport vérifiables, traces détaillées locales exclues
+!results/p5_progress.json
+!results/p5_verification.json
+
+# P6 : données d’interface privées et preuves finales
+data/ui_uploads/
+.streamlit/secrets.toml
+!results/p6_progress.json
+!results/p6_verification.json
+
+# P7-A : rapports expurges uniquement
+!results/p7_progress.json
+!results/p7_verification.json
+
+data/p7_demo/
+# Captures explicitement choisies : demonstration synthetique uniquement
+!docs/assets/p7_accueil.jpg
+!docs/assets/p7_sources.jpg
+!docs/assets/p7_mobile.jpg
+
+# Finition finale : preuves expurgees et quatre captures AUR-42
+!results/final_polish_progress.json
+!results/final_polish_verification.json
+!docs/assets/polish_desktop.jpg
+!docs/assets/polish_question_answer.jpg
+!docs/assets/polish_source_table.jpg
+!docs/assets/polish_mobile.jpg
+
+# Preuves experimentales privees : ne jamais publier
+results/private/
+
+# P7-B : bilan d’assainissement public ; suivi operationnel local
+!results/p7b_sanitization.json

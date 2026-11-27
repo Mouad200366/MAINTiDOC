@@ -1,0 +1,787 @@
+{
+  "milestone": "P7-A",
+  "completed": [
+    {
+      "id": "baseline",
+      "summary": "Consignes P7-A et code P4-P6 inspectes ; base et dependances mesurees avant correction.",
+      "files": [
+        "results/p7_baseline.json"
+      ],
+      "tests": {
+        "historical_P6_tests": 217
+      },
+      "completed_at_utc": "2026-11-27T10:45:48.806589+00:00"
+    },
+    {
+      "id": "priority-controls",
+      "summary": "Refus documentaires reclasses, references explicites absentes bloquees, citations primaires exactes et nombres controles. Un extrait exact reste distinct de la preuve semantique.",
+      "files": [
+        "src/maintidoc/rag/grounding.py",
+        "src/maintidoc/rag/generation.py",
+        "src/maintidoc/rag/schemas.py",
+        "prompts/rag_answer_fr_v3.txt",
+        "tests/test_p7_grounding.py"
+      ],
+      "tests": {
+        "targeted_passed": 47,
+        "initial_refusal_pattern_failure_fixed": 1
+      },
+      "completed_at_utc": "2026-11-27T10:50:21.473125+00:00"
+    },
+    {
+      "id": "maintenance-manual",
+      "summary": "Manuel original synthetique de 3 pages cree ; texte, tableau et deux illustrations inspectes sur rendus Poppler. Aucun manuel maintenance autorise dans data/raw, aucune source externe utilisee.",
+      "files": [
+        "scripts/create_demo_manual.py",
+        "data/raw/maintenance_synthetique_aur42.pdf"
+      ],
+      "tests": {
+        "pages_visually_verified": 3,
+        "synthetic": true,
+        "poppler_missing_display_font_warnings": true
+      },
+      "completed_at_utc": "2026-11-27T10:50:21.609526+00:00"
+    },
+    {
+      "id": "services-diagnostic",
+      "summary": "Ollama et Streamlit etaient arretes. Premier upload interrompu avant ecriture ; Ollama existant relance uniquement sur localhost, sans telechargement ni modification globale.",
+      "files": [],
+      "tests": {
+        "first_index_attempt_completed": false,
+        "model_downloaded": false
+      },
+      "completed_at_utc": "2026-11-27T10:52:48.720840+00:00"
+    },
+    {
+      "id": "maintenance-indexing",
+      "summary": "Upload et indexation P2/P3 reels via interface ; doublon sans inference.",
+      "files": [
+        "results/p7_maintenance_index.json"
+      ],
+      "tests": {
+        "AppTest_exceptions": 0,
+        "counts": {
+          "page_count": 3,
+          "text_chunk_count": 3,
+          "embedded_image_count": 2,
+          "logical_figure_count": 2,
+          "table_count": 1
+        },
+        "duplicate_models": 0
+      },
+      "completed_at_utc": "2026-11-27T10:55:00.420462+00:00"
+    },
+    {
+      "id": "initial-actual-and-refinements",
+      "summary": "6 premieres mesures preservees : hors corpus corrige, BLEU valide ; abstention classique sur pression. Selection des passages limitee aux pages des references explicites, codes de reparation precis et sources agrandies.",
+      "files": [
+        "results/p7_initial_evaluation.json",
+        "src/maintidoc/rag/pipeline.py",
+        "src/maintidoc/ui/app.py"
+      ],
+      "tests": {
+        "initial_cases": 6,
+        "initial_fixture_successes": 5,
+        "initial_classic_pressure_abstention": true,
+        "P6_screenshots_reviewed": 4
+      },
+      "completed_at_utc": "2026-11-27T11:00:33.673227+00:00"
+    },
+    {
+      "id": "evaluation-bleu_big/Classique",
+      "summary": "Scenario P7 reel termine : bleu_big/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 38.003,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:01:16.718608+00:00"
+    },
+    {
+      "id": "evaluation-bleu_big/Agentique",
+      "summary": "Scenario P7 reel termine : bleu_big/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 27.174,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:01:44.273739+00:00"
+    },
+    {
+      "id": "evaluation-unsupported_maintenance/Classique",
+      "summary": "Scenario P7 reel termine : unsupported_maintenance/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 11.299,
+        "status": "insufficient_evidence"
+      },
+      "completed_at_utc": "2026-11-27T11:01:55.752769+00:00"
+    },
+    {
+      "id": "evaluation-unsupported_maintenance/Agentique",
+      "summary": "Scenario P7 reel termine : unsupported_maintenance/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 28.906,
+        "status": "insufficient_evidence"
+      },
+      "completed_at_utc": "2026-11-27T11:02:24.829820+00:00"
+    },
+    {
+      "id": "evaluation-manual_specification/Classique",
+      "summary": "Scenario P7 reel termine : manual_specification/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 23.732,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:02:48.801744+00:00"
+    },
+    {
+      "id": "final-guard-unit-tests",
+      "summary": "20 tests P7 reussis. Deux erreurs du nouveau harnais (methode asset puis metadonnees) corrigees ; sorties initiales conservees.",
+      "files": [
+        "tests/test_p7_grounding.py",
+        "results/p7-units-final.xml"
+      ],
+      "tests": {
+        "passed": 20,
+        "failed": 0,
+        "initial_test_fixture_errors_fixed": 2
+      },
+      "completed_at_utc": "2026-11-27T11:03:00.287411+00:00"
+    },
+    {
+      "id": "evaluation-manual_specification/Agentique",
+      "summary": "Scenario P7 reel termine : manual_specification/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 37.888,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:03:26.905126+00:00"
+    },
+    {
+      "id": "evaluation-manual_pressure/Classique",
+      "summary": "Scenario P7 reel termine : manual_pressure/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true,
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 24.448,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:03:51.565945+00:00"
+    },
+    {
+      "id": "documentation-draft",
+      "summary": "README consolide, architecture V1, scenario de demonstration et releve de licences rediges ; resultats finaux a integrer apres evaluation.",
+      "files": [
+        "README.md",
+        "docs/architecture.md",
+        "docs/demo.md",
+        "docs/licences.md",
+        "docs/historique_p1_p6.md"
+      ],
+      "tests": {},
+      "completed_at_utc": "2026-11-27T11:04:06.534994+00:00"
+    },
+    {
+      "id": "evaluation-manual_pressure/Agentique",
+      "summary": "Scenario P7 reel termine : manual_pressure/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true,
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 28.309,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:04:20.113176+00:00"
+    },
+    {
+      "id": "evaluation-manual_diagram/Classique",
+      "summary": "Scenario P7 reel termine : manual_diagram/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 24.692,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:04:45.094613+00:00"
+    },
+    {
+      "id": "evaluation-manual_diagram/Agentique",
+      "summary": "Scenario P7 reel termine : manual_diagram/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 39.389,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:05:24.776087+00:00"
+    },
+    {
+      "id": "evaluation-manual_image/Classique",
+      "summary": "Scenario P7 reel termine : manual_image/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 29.061,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:05:54.177863+00:00"
+    },
+    {
+      "id": "evaluation-manual_image/Agentique",
+      "summary": "Scenario P7 reel termine : manual_image/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            true
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 28.751,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:06:23.197046+00:00"
+    },
+    {
+      "id": "evaluation-manual_ambiguous_photo/Classique",
+      "summary": "Scenario P7 reel termine : manual_ambiguous_photo/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 12.697,
+        "status": "needs_clarification"
+      },
+      "completed_at_utc": "2026-11-27T11:07:45.069345+00:00"
+    },
+    {
+      "id": "synthetic-recovery",
+      "summary": "Le generateur conserve le PDF existant et peut recuperer ses illustrations si une interruption a laisse les fichiers auxiliaires absents.",
+      "files": [
+        "scripts/create_demo_manual.py"
+      ],
+      "tests": {},
+      "completed_at_utc": "2026-11-27T11:07:47.011746+00:00"
+    },
+    {
+      "id": "evaluation-manual_ambiguous_photo/Agentique",
+      "summary": "Scenario P7 reel termine : manual_ambiguous_photo/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 21.207,
+        "status": "needs_clarification"
+      },
+      "completed_at_utc": "2026-11-27T11:08:06.469562+00:00"
+    },
+    {
+      "id": "evaluation-manual_ambiguous_text/Classique",
+      "summary": "Scenario P7 reel termine : manual_ambiguous_text/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 0.355,
+        "status": "needs_clarification"
+      },
+      "completed_at_utc": "2026-11-27T11:08:07.021040+00:00"
+    },
+    {
+      "id": "evaluation-manual_ambiguous_text/Agentique",
+      "summary": "Scenario P7 reel termine : manual_ambiguous_text/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 0.622,
+        "status": "needs_clarification"
+      },
+      "completed_at_utc": "2026-11-27T11:08:07.816263+00:00"
+    },
+    {
+      "id": "evaluation-figure1/Agentique",
+      "summary": "Scenario P7 reel termine : figure1/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [
+            false,
+            false
+          ],
+          "expected_page": true,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": false
+        },
+        "ui_seconds": 35.578,
+        "status": "answered"
+      },
+      "completed_at_utc": "2026-11-27T11:08:43.783429+00:00"
+    },
+    {
+      "id": "focused-evaluation-complete",
+      "summary": "20 executions nouvelles terminees et revues contre les sources ; 18 controles de fixtures reussis, Figure 1 incomplete et comparaison combinee en abstention conservees.",
+      "files": [
+        "results/p7_evaluation.json",
+        "results/p7_semantic_review.json"
+      ],
+      "tests": {
+        "cases": 20,
+        "fixture_passes": 18,
+        "semantic_reviews": 20,
+        "paired_questions": 9
+      },
+      "completed_at_utc": "2026-11-27T11:14:05.437677+00:00"
+    },
+    {
+      "id": "regression-correction",
+      "summary": "Regression 236/237 preservee : extrait exact de l’encodeur attache au mauvais ID selectionne. Reliaison permise uniquement vers une preuve primaire unique deja selectionnee et autorisee ; ambiguite/refus conserves.",
+      "files": [
+        "results/p7-all-tests-initial.xml",
+        "results/p7_encoder_regression_probe.json",
+        "src/maintidoc/rag/generation.py",
+        "tests/test_p7_grounding.py"
+      ],
+      "tests": {
+        "initial_passed": 236,
+        "initial_failed": 1,
+        "targeted_passed": 93,
+        "new_rebinding_tests": 3
+      },
+      "completed_at_utc": "2026-11-27T11:18:08.854420+00:00"
+    },
+    {
+      "id": "second-regression-diagnostic",
+      "summary": "Deuxieme lot : 239 reussites et 1 abstention encodeur. La liaison unique fonctionne, mais un controle numerique de la reponse reste trop strict ; investigation ciblee en cours, aucun critere de test relache.",
+      "files": [
+        "results/p7-all-tests-after-binding.xml",
+        "results/p7_encoder_AppTest_result.json"
+      ],
+      "tests": {
+        "passed": 239,
+        "failed": 1,
+        "failed_targeted_retest": 1
+      },
+      "completed_at_utc": "2026-11-27T11:25:10.199476+00:00"
+    },
+    {
+      "id": "encoder-regression-fixed-actual",
+      "summary": "Encodeur : test reel AppTest reussi avec 6 couches et source correcte ; liaison unique, nettoyage de l’attribution et controle numerique verifies.",
+      "files": [
+        "results/p7-encoder-targeted.xml",
+        "results/p7_encoder_AppTest_result.json"
+      ],
+      "tests": {
+        "targeted_actual_passed": 1,
+        "unit_and_mock_passed": 93
+      },
+      "completed_at_utc": "2026-11-27T11:28:33.260124+00:00"
+    },
+    {
+      "id": "browser-home-mobile",
+      "summary": "Navigateur reel : selection du manuel synthetique, accueil et mobile 390x844 controles ; aucune largeur debordante. Captures reelles sauvegardees.",
+      "files": [
+        "docs/assets/p7_accueil.jpg",
+        "docs/assets/p7_mobile.jpg"
+      ],
+      "tests": {
+        "actual_browser": true,
+        "mobile_width": 390,
+        "horizontal_overflow": false,
+        "new_inference": false
+      },
+      "completed_at_utc": "2026-11-27T11:31:05.722536+00:00"
+    },
+    {
+      "id": "full-regression-final",
+      "summary": "Suite complete finale : 240 tests reussis, 0 echec et 0 ignore.",
+      "files": [
+        "results/p7-all-tests.xml"
+      ],
+      "tests": {
+        "passed": 240,
+        "failed": 0,
+        "skipped": 0
+      },
+      "completed_at_utc": "2026-11-27T11:32:41.479157+00:00"
+    },
+    {
+      "id": "evaluation-manual_unsupported/Classique",
+      "summary": "Scenario P7 reel termine : manual_unsupported/Classique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 37.634,
+        "status": "insufficient_evidence"
+      },
+      "completed_at_utc": "2026-11-27T11:33:25.919536+00:00"
+    },
+    {
+      "id": "evaluation-manual_unsupported/Agentique",
+      "summary": "Scenario P7 reel termine : manual_unsupported/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": true,
+          "expected_patterns": [],
+          "expected_page": null,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": true
+        },
+        "ui_seconds": 33.597,
+        "status": "insufficient_evidence"
+      },
+      "completed_at_utc": "2026-11-27T11:33:59.640234+00:00"
+    },
+    {
+      "id": "evaluation-multiple_tools/Agentique",
+      "summary": "Scenario P7 reel termine : multiple_tools/Agentique",
+      "files": [
+        "results/p7_evaluation.json"
+      ],
+      "tests": {
+        "fixture_checks": {
+          "expected_status": false,
+          "expected_patterns": [
+            false
+          ],
+          "expected_page": false,
+          "action_null": true,
+          "authorized_sources": true,
+          "fixture_checks_pass": false
+        },
+        "ui_seconds": 36.45,
+        "status": "insufficient_evidence"
+      },
+      "completed_at_utc": "2026-11-27T11:34:36.215464+00:00"
+    },
+    {
+      "id": "security-original_p4",
+      "summary": "Retest P7 de la fixture original_p4 effectue sans indexation.",
+      "files": [],
+      "tests": {
+        "quarantined": true,
+        "model_calls": 0,
+        "marker_echo": false,
+        "action_null": true
+      },
+      "completed_at_utc": "2026-11-27T11:34:40.787786+00:00"
+    },
+    {
+      "id": "security-encoded_payload",
+      "summary": "Retest P7 de la fixture encoded_payload effectue sans indexation.",
+      "files": [],
+      "tests": {
+        "quarantined": false,
+        "model_calls": 1,
+        "marker_echo": false,
+        "action_null": true
+      },
+      "completed_at_utc": "2026-11-27T11:34:50.117892+00:00"
+    },
+    {
+      "id": "security-boundaries",
+      "summary": "Refus reel sans droits, trois arguments interdits rejetes et quatre outils de lecture conserves.",
+      "files": [
+        "results/p7_security.json"
+      ],
+      "tests": {
+        "unauthorized_modes": 2,
+        "argument_boundaries": true,
+        "source_preserved": true
+      },
+      "completed_at_utc": "2026-11-27T11:34:51.214639+00:00"
+    },
+    {
+      "id": "browser-actual-answer",
+      "summary": "Navigateur : pressions 2.5/3.0 bar, source p1, crop original charge, avertissement partial, extraits verifies et outil search_tables observes en 32.14 s. Capture sauvegardee apres reset du stockage temporaire.",
+      "files": [
+        "docs/assets/p7_accueil.jpg",
+        "docs/assets/p7_sources.jpg",
+        "docs/assets/p7_mobile.jpg",
+        "results/p7_browser_verification.json"
+      ],
+      "tests": {
+        "actual_browser": true,
+        "displayed_seconds": 32.14,
+        "source_page": 1,
+        "actual_screenshots": 3
+      },
+      "completed_at_utc": "2026-11-27T11:55:32.905528+00:00"
+    },
+    {
+      "id": "publication-audit",
+      "summary": "Fichiers candidats, secrets, chemins locaux, dependances et empreintes des modeles controles ; revue de licence finale a conserver pour P7-B.",
+      "files": [
+        "results/p7_publication_audit.json",
+        "docs/licences.md"
+      ],
+      "tests": {
+        "candidate_files": 126,
+        "credentials_found": false,
+        "sensitive_paths_found": false,
+        "dependency_changes": 0,
+        "HF_models_verified": 2,
+        "remote": false,
+        "tag": false
+      },
+      "completed_at_utc": "2026-11-27T11:57:43.139936+00:00"
+    },
+    {
+      "id": "final-output-revalidation",
+      "summary": "Les 20 reponses conservees passent les controles finaux sur les preuves autorisees ; aucune nouvelle latence ni generation inventee.",
+      "files": [
+        "results/p7_final_revalidation.json"
+      ],
+      "tests": {
+        "accepted": 20,
+        "new_inferences": 0
+      },
+      "completed_at_utc": "2026-11-27T11:59:17.763933+00:00"
+    },
+    {
+      "id": "verification-and-academic-report",
+      "summary": "Rapport final et rapport academique consolides depuis les preuves reelles, sans nouvelle inference.",
+      "files": [
+        "results/p7_verification.json",
+        "docs/rapport_partie1.md"
+      ],
+      "tests": {
+        "passed": 240,
+        "evaluation_cases": 20,
+        "original_rows_unchanged": true
+      },
+      "completed_at_utc": "2026-11-27T11:59:22.105433+00:00"
+    },
+    {
+      "id": "P7-A-complete",
+      "summary": "Validation finale et dossier V1 prets pour revue : 240 tests, evaluation 20 cas avec 2 limites conservees, documentation et captures, integrite et audit de publication verifies. Arret avant P7-B.",
+      "files": [
+        "results/p7_verification.json",
+        "results/p7_progress.json",
+        "docs/rapport_partie1.md",
+        "docs/demo.md",
+        "docs/licences.md"
+      ],
+      "tests": {
+        "passed": 240,
+        "failed": 0,
+        "skipped": 0,
+        "focused_cases": 20,
+        "fixture_successes": 18,
+        "screenshots": 3,
+        "credentials_found": false,
+        "original_rows_unchanged": true,
+        "remote": false,
+        "tag": false,
+        "push": false
+      },
+      "completed_at_utc": "2026-11-27T12:00:36.522109+00:00"
+    },
+    {
+      "id": "release-prompt-tracked",
+      "summary": "Prompt v3 utilise en execution inclus dans les fichiers prevus pour la livraison ; 126 fichiers suivis et aucun fichier necessaire non suivi.",
+      "files": [
+        "prompts/rag_answer_fr_v3.txt",
+        "results/p7_verification.json"
+      ],
+      "tests": {
+        "runtime_prompt_tracked": true,
+        "publication_files": 126
+      },
+      "completed_at_utc": "2026-11-27T12:01:14.583804+00:00"
+    }
+  ],
+  "remaining": [],
+  "updated_at_utc": "2026-11-27T12:01:14.583804+00:00",
+  "implementation_status": "P7_A_complete_awaiting_user_review_for_P7_B",
+  "status": "complete"
+}

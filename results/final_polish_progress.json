@@ -1,0 +1,177 @@
+{
+  "milestone": "final_prepublication_polish",
+  "status": "complete",
+  "updated_at_utc": "2026-11-27T13:04:44.138603+00:00",
+  "completed": [
+    {
+      "id": "baseline",
+      "status": "complete",
+      "summary": "Independent review instructions accepted; existing P7 results and publication state inspected."
+    },
+    {
+      "id": "ui-style",
+      "status": "complete",
+      "summary": "Marge superieure de 5 rem sur desktop et mobile pour degager l’en-tete Streamlit ; identite graphique conservee.",
+      "files": [
+        "src/maintidoc/ui/app.py"
+      ],
+      "tests": {
+        "AppTest_passed": 11,
+        "pip_check_exit_code": 0
+      },
+      "at_utc": "2026-11-27T12:13:26.092618+00:00"
+    },
+    {
+      "id": "licenses",
+      "status": "complete",
+      "summary": "Licences AGPL-3.0-only et CC0-1.0 installees, 8 notices tierces conservees. Metadonnees setuptools validees et nouveau manuel construit en isolation sans PDF tiers ni modele.",
+      "files": [
+        "LICENSE",
+        "NOTICE.md",
+        "THIRD_PARTY_NOTICES.md",
+        "LICENSES/CC0-1.0.txt",
+        "LICENSES/AUR-42.md",
+        "pyproject.toml"
+      ],
+      "tests": {
+        "license_metadata_validated": true,
+        "synthetic_build_without_third_party_PDF": true,
+        "original_PDF_unchanged": true,
+        "model_calls": 0
+      },
+      "at_utc": "2026-11-27T12:16:46.973152+00:00"
+    },
+    {
+      "id": "documentation",
+      "status": "complete",
+      "summary": "Instructions autonomes AUR-42 corrigees, schema initial explicite, dependances des tests au PDF local identifiees et 17 resultats conserves/3 cas reexecutes/20 validations hors inference explicites.",
+      "files": [
+        "README.md",
+        "docs/demo.md",
+        "docs/rapport_partie1.md",
+        "docs/licences.md"
+      ],
+      "tests": {},
+      "at_utc": "2026-11-27T12:20:12.694079+00:00"
+    },
+    {
+      "id": "screenshot-desktop",
+      "status": "complete",
+      "summary": "Capture reelle 1440x900 : barre laterale ouverte, upload PDF, document AUR-42 et mode RAG visibles.",
+      "files": [
+        "docs/assets/polish_desktop.jpg"
+      ],
+      "tests": {
+        "width": 1440,
+        "height": 900,
+        "header_bottom": 60,
+        "heading_top": 80,
+        "horizontal_overflow": false
+      },
+      "at_utc": "2026-11-27T12:23:16.652728+00:00"
+    },
+    {
+      "id": "screenshot-mobile",
+      "status": "complete",
+      "summary": "Titre entier a 390x844 : debut a 80 px, en-tete termine a 60 px, degagement de 20 px et aucune largeur debordante. Capture viewport initiale arrondie a 843 px remplacee par capture reelle pleine page.",
+      "files": [
+        "docs/assets/polish_mobile.jpg"
+      ],
+      "tests": {
+        "width": 390,
+        "height": 844,
+        "header_bottom": 60,
+        "heading_top": 80,
+        "clearance_pixels": 20,
+        "horizontal_overflow": false,
+        "initial_capture_rounding_pixels": 1
+      },
+      "at_utc": "2026-11-27T12:24:40.957600+00:00"
+    },
+    {
+      "id": "screenshot-question-answer",
+      "status": "complete",
+      "summary": "Echange reel complet, valeurs 2.5 et 3.0 bar, citation AUR-42 page 1 et duree affichee 35.67 s ; une seule question soumise pour les captures.",
+      "files": [
+        "docs/assets/polish_question_answer.jpg"
+      ],
+      "tests": {
+        "width": 1440,
+        "height": 900,
+        "new_question_submissions": 1,
+        "displayed_seconds": 35.67,
+        "source_page": 1
+      },
+      "at_utc": "2026-11-27T12:26:26.703027+00:00"
+    },
+    {
+      "id": "screenshot-source-table",
+      "status": "complete",
+      "summary": "Tableau original AUR-42 complet, citation page 1 et avertissement partial visibles ; image originale chargee 1034x598.",
+      "files": [
+        "docs/assets/polish_source_table.jpg"
+      ],
+      "tests": {
+        "width": 1440,
+        "height": 900,
+        "original_image_loaded": true,
+        "natural_width": 1034,
+        "natural_height": 598
+      },
+      "at_utc": "2026-11-27T12:27:18.339697+00:00"
+    },
+    {
+      "id": "publication-audit",
+      "status": "complete",
+      "summary": "Audit des fichiers candidats et licences approuvees : aucun secret, chemin personnel ou donnee interdite ; autorisation P7-B encore requise.",
+      "files": [
+        "results/final_polish_publication_audit.json"
+      ],
+      "tests": {
+        "candidate_files": 148,
+        "secrets_found": false,
+        "forbidden_files": false,
+        "dependency_changes": 0
+      },
+      "at_utc": "2026-11-27T13:03:54.700298+00:00"
+    },
+    {
+      "id": "verification-report",
+      "status": "complete",
+      "summary": "53 tests cibles reussis, pip check valide, empreintes et dimensions reelles consolidees ; donnees et resultats historiques conserves.",
+      "files": [
+        "results/final_polish_verification.json",
+        "results/p7_verification.json"
+      ],
+      "tests": {
+        "passed": 53,
+        "pip_check": true,
+        "screenshots": 4,
+        "database_unchanged": true
+      },
+      "at_utc": "2026-11-27T13:03:59.839706+00:00"
+    },
+    {
+      "id": "final-publication-selection",
+      "status": "complete",
+      "summary": "148 fichiers candidats controles puis prepares dans l’index local ; aucun secret, PDF, poids ou donnee privee. Textes juridiques identiques aux originaux, donnees et experiences preservees. Finition terminee, publication P7-B non commencee.",
+      "files": [
+        ".gitattributes",
+        "results/final_polish_verification.json",
+        "results/p7_verification.json"
+      ],
+      "tests": {
+        "candidate_files": 148,
+        "targeted_tests_passed": 53,
+        "pip_check": true,
+        "documentation_links": 40,
+        "legal_files_byte_preservation": true,
+        "remote": false,
+        "tags": 0,
+        "push": false
+      },
+      "at_utc": "2026-11-27T13:04:44.138603+00:00"
+    }
+  ],
+  "remaining": []
+}
